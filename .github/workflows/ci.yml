@@ -52,10 +52,14 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
-
       - name: Install SDK / NDK / CMake
-        run: sdkmanager "platforms;android-34" "build-tools;34.0.0" "ndk;26.1.10909125" "cmake;3.22.1"
+        # ubuntu-24.04 runners ship an Android SDK already (ANDROID_HOME is preset); android-actions/setup-android@v3
+        # additionally tries to install the legacy "tools" package, which Google removed from the repository -> use the
+        # preinstalled sdkmanager directly instead, only for the packages this project actually needs.
+        run: |
+          SDKMGR="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMGR" --licenses > /dev/null || true
+          "$SDKMGR" --install "platform-tools" "platforms;android-34" "build-tools;34.0.0" "ndk;26.1.10909125" "cmake;3.22.1"
 
       - uses: gradle/actions/setup-gradle@v4
         with:
