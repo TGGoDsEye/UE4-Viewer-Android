@@ -72,7 +72,7 @@ std::string fingerprint(const std::vector<std::string>& roots) {
   std::vector<std::string> lines;
   for (const auto& rt : roots) walk(rt, [&](const fs::path& p) {
     std::string ps = p.string(); if (!(is_pkg(ps) || is_audio(ps) || is_text(ps))) return;
-    std::error_code ec; auto sz = fs::file_size(p, ec); auto mt = fs::last_write_time(p, ec).time_since_epoch().count();
+    std::error_code ec; uint64_t sz = static_cast<uint64_t>(fs::file_size(p, ec)); int64_t mt = static_cast<int64_t>(fs::last_write_time(p, ec).time_since_epoch().count());
     lines.push_back(ps + "|" + std::to_string(sz) + "|" + std::to_string(mt));
   });
   std::sort(lines.begin(), lines.end()); std::string all; for (auto& l : lines) all += l + ";";
