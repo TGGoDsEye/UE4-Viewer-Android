@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.UEViewer" parent="android:Theme.Material.NoActionBar" />
+</resources>

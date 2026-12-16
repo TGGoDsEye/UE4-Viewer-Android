@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UE Asset Viewer</title>
+<script type=importmap>{"imports":{"three":"/vendor/three/build/three.module.min.js","three/addons/":"/vendor/three/examples/jsm/"}}</script>
+<style>
+:root{--bg:#0b1020;--p:#131a2e;--b:#243049;--t:#dfe6f5;--m:#8a96b3;--a:#3b82f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:14px system-ui,sans-serif}
+header{display:flex;gap:8px;align-items:center;padding:10px;border-bottom:1px solid var(--b);flex-wrap:wrap}
+header b{font-size:16px}input,select,button{background:var(--p);color:var(--t);border:1px solid var(--b);border-radius:8px;padding:8px;font:inherit}
+button{cursor:pointer}button.pri,button.on{background:var(--a);border-color:var(--a)}a.btn{background:var(--p);border:1px solid var(--b);border-radius:8px;padding:8px;color:var(--t);text-decoration:none;display:inline-block}
+#path{flex:1;min-width:140px}.tabs{display:flex;gap:6px;padding:8px 10px;overflow-x:auto}.tabs button{white-space:nowrap}
+.bar{display:flex;gap:6px;padding:0 10px 8px}.bar input{flex:1}#prog{height:3px;background:var(--a);width:0}
+#list{padding:0 10px 60px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.card{background:var(--p);border:1px solid var(--b);border-radius:8px;overflow:hidden;cursor:pointer;font-size:12px}
+.card img{width:100%;aspect-ratio:1;object-fit:contain;background:repeating-conic-gradient(#1a2338 0 25%,#121a2c 0 50%) 0 0/16px 16px;display:block}
+.card span,.row small{display:block;padding:4px 6px;word-break:break-all;color:var(--m)}
+.row{background:var(--p);border:1px solid var(--b);border-radius:8px;margin-bottom:6px;padding:8px;cursor:pointer;word-break:break-all}.row small{padding:2px 0 0}
+#modal{position:fixed;inset:0;background:#000c;display:none;z-index:9}#modal.show{display:block}
+#dlg{position:absolute;inset:0;margin:auto;max-width:900px;background:var(--bg);overflow:auto;padding:12px;border:1px solid var(--b)}
+#dlg h3{margin:0 40px 2px 0;word-break:break-all}#x{position:fixed;right:12px;top:10px;z-index:10}
+#vw{position:relative;height:52vh;background:radial-gradient(#1b2745,#0a0f1d);border-radius:10px;overflow:hidden;margin:8px 0}
+#vw canvas{width:100%;height:100%;display:block}#vmsg{position:absolute;inset:0;display:grid;place-items:center;color:var(--m);pointer-events:none;text-align:center;padding:10px}
+.tools,.dl{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.sec{margin:12px 0 4px;color:var(--m);font-size:12px;text-transform:uppercase}
+.chip{background:var(--p);border:1px solid var(--b);border-radius:14px;padding:4px 10px;font-size:12px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px}td{border-bottom:1px solid var(--b);padding:4px;vertical-align:top;word-break:break-all}td:first-child{color:var(--m);width:38%}
+.big{max-width:100%;max-height:60vh;background:repeating-conic-gradient(#1a2338 0 25%,#121a2c 0 50%) 0 0/16px 16px;display:block;margin:8px auto}
+.err{color:#f87171}.bad{aspect-ratio:1;display:grid;place-items:center;color:#f87171;background:#1a1220;font-size:11px;text-align:center;padding:4px}#warn{padding:2px 10px;color:#fbbf24;font-size:12px}pre{white-space:pre-wrap;font-size:11px;max-height:30vh;overflow:auto}
+</style></head><body>
+<header><b>UE Asset Viewer</b><input id=path placeholder="Folder path (khali = auto)"><button id=br title="Folder chuno">📁</button><button class=pri id=open>Open</button><button id=rs title=Rescan>⟳</button><button id=cl title="Unused files saaf karo">🧹</button><button id=dg title="Diagnose: asset kyun nahi dikh raha / chal raha">🩺</button><button id=tm title="Folder me dates / times dhundo">🕒</button></header><div id=warn></div>
+<div id=prog></div><div class=tabs id=tabs></div>
+<div class=bar><input id=q placeholder="Search assets..."><button id=vm title="grid/list">▦</button></div>
+<div id=list></div>
+<div id=modal><button id=x>✕</button><div id=dlg></div></div>
+<script type=module>
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {OBJExporter} from 'three/addons/exporters/OBJExporter.js';
+const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const U=(p,q={})=>'/api/'+p+'?'+new URLSearchParams(q);
+const J=async(p,q)=>{const j=await(await fetch(U(p,q))).json();if(j.error)throw Error(j.error);return j};
+let cat='',view='grid',off=0,tot=0,V=null,items={},counts={};
+const TABS=[['','All assets'],['Models','Models'],['Textures','Textures & sprites'],['Animations','Animations'],['Skeletons','Skeletons'],['Audio','Audio'],['Files','Files']];
+function tabs(){$('#tabs').innerHTML=TABS.map(([k,l])=>`<button class="${k===cat?'on':''}" data-c="${k}">${l} ${k?(counts[k]||0):Object.values(counts).reduce((a,b)=>a+b,0)}</button>`).join('')}
+$('#tabs').onclick=e=>{const c=e.target.dataset.c;if(c===undefined)return;cat=c;tabs();load(true)};
+$('#q').oninput=()=>{clearTimeout(window._t);window._t=setTimeout(()=>load(true),250)};
+$('#vm').onclick=()=>{view=view==='grid'?'list':'grid';load(true)};
+$('#open').onclick=async()=>{try{await J('scan',{path:$('#path').value});poll()}catch(e){alert(e.message)}};
+$('#rs').onclick=async()=>{try{await J('scan',{rescan:1});poll()}catch(e){alert(e.message)}};
+$('#br').onclick=()=>browse($('#path').value||'');
+async function diag(q){show(`<h3>🩺 Diagnose</h3><div class=tools><input id=dn placeholder="asset naam (jaise NJ_Run)" value="${E(q.name||'NJ_Run')}" style="flex:1"><button class=pri id=dr>Check</button></div><div id=do><small>Check chal raha hai… (acl_dump pehli baar compile ho to 1-2 min lag sakte hain)</small></div>`);
+ const run=async()=>{$('#do').innerHTML='<small>Check chal raha hai… (acl_dump compile ho to 1-2 min)</small>';try{const r=await J('diag',q.id?{id:q.id}:{name:$('#dn').value});
+  $('#do').innerHTML=r.steps.map(s=>`<div class=row style="border-left:4px solid ${s.ok===true?'#22c55e':s.ok===false?'#ef4444':'#f59e0b'}"><b>${s.ok===true?'✔':s.ok===false?'✘':'•'} ${E(s.title)}</b><small style="white-space:pre-wrap">${E(s.detail)}</small></div>`).join('')}catch(e){$('#do').innerHTML='<p class=err>'+E(e.message)+'</p>'}};
+ $('#dr').onclick=run;run()}
+$('#dg').onclick=()=>diag({});
+const hitRows=(hs)=>hs.map(h=>`<div class=row style="border-left:4px solid ${h.confidence==='high'?'#22c55e':h.confidence==='medium'?'#f59e0b':'#6b7280'}"><b>${E(h.iso||h.raw)}</b> <small>${E(h.confidence)} · ${E(h.kind)}${h.offset!==undefined?' @'+h.offset:''}</small><small style="white-space:pre-wrap">${E(h.raw!==h.iso?'text: '+h.raw+'  ':'')}${E(h.context||'')}${h.note?'\n'+E(h.note):''}</small></div>`).join('');
+async function openTimes(a,deep){show(`<h3>🕒 Dates & times</h3><small>${E(a.name)}</small><div id=tt>Dhundh raha hu…</div>`);
+ try{const r=await J('times',{id:a.id,deep:deep?1:0});
+  $('#tt').innerHTML=`<div class=tools><button id=td>${deep?'Deep scan ON (low confidence)':'Deep scan (numeric epochs, low confidence)'}</button></div>
+  ${r.files.map(f=>`<div class=sec>${E(f.file)} · ${f.size} B · file modified ${E(f.filesystem.modified)}</div>${f.hits.length?hitRows(f.hits):'<small>text me koi date/time nahi mila</small>'}${f.truncated?'<small class=err>pehli 500 hits dikhayi</small>':''}`).join('')}
+  ${r.typed.length?`<div class=sec>Typed DateTime / Timespan properties</div>${r.typed.map(t=>`<div class=row><b>${E(t.iso||t.duration)}</b> <small>${E(t.cls)}.${E(t.export)} · ${E(t.property)} · ${E(t.kind)} · ticks ${t.ticks}</small></div>`).join('')}`:''}`;
+  $('#td').onclick=()=>{CUR=a;openTimes(a,!deep)}}catch(e){$('#tt').innerHTML='<p class=err>'+E(e.message)+'</p>'}}
+$('#tm').onclick=async()=>{show('<h3>🕒 Folder me dates / times</h3><div id=ta>Scan chal raha hai…</div>');const run=async()=>{try{const r=await J('timesall',{start:1});
+  $('#ta').innerHTML=(r.running?`<small>${r.done}/${r.total} files…</small>`:`<small>${r.results.length} files me dates mili (sirf high/medium confidence)</small>`)+r.results.map(f=>`<div class=sec>${E(f.file)} (${f.count})</div>${hitRows(f.hits)}`).join('');
+  if(r.running)setTimeout(run,1200)}catch(e){$('#ta').innerHTML='<p class=err>'+E(e.message)+'</p>'}};run()};
+$('#cl').onclick=async()=>{try{const s=await J('clean');const rows=o=>Object.entries(o).map(([k,v])=>`<tr><td>${E(k)}</td><td>${v}</td></tr>`).join('');
+ show(`<h3>🧹 Clean</h3><div class=sec>Rakhenge (viewer me dikhte hain)</div><table>${rows(s.keep)}</table><div class=sec>Unused (${s.unused_mb} MB)</div><table>${rows(s.unused)||'<tr><td>kuch nahi</td></tr>'}</table>
+ <div class=tools><button class=pri id=mv>Unused ko _unused/ folder me move karo</button></div><small>Move reversible hai (files delete nahi hoti, _unused/ se wapas la sakte ho).</small>`);
+ $('#mv').onclick=async()=>{try{const r=await J('clean',{apply:1});alert(r.moved+' files _unused/ me gayi');$('#x').click();poll()}catch(e){alert(e.message)}}}catch(e){alert(e.message)}};
+async function browse(p){try{const r=await J('ls',{path:p});show(`<h3>📁 Folder chuno</h3><small>${E(r.path)}</small><div class=tools><button class=pri id=use>✔ Ye folder use karo${r.has?' (assets mile)':''}</button></div>${r.parent?`<div class=row data-p="${E(r.parent)}">⬆ ..</div>`:''}${r.dirs.map(d=>`<div class=row data-p="${E(d.path)}">📂 ${E(d.name)}</div>`).join('')||'<small>koi subfolder nahi</small>'}`);
+ $('#use').onclick=async()=>{try{await J('scan',{path:r.path});$('#path').value=r.path;$('#x').click();poll()}catch(e){alert(e.message)}};
+ $('#dlg').onclick=e=>{const c=e.target.closest('[data-p]');if(c)browse(c.dataset.p)}}catch(e){alert(e.message)}}
+async function load(reset){
+ if(reset){off=0;$('#list').innerHTML='<div class=grid id=g></div>';items={}}
+ const r=await J('assets',{cat,q:$('#q').value,off,limit:120});tot=r.total;
+ const g=$('#g');if(view==='list')g.className='';
+ g.insertAdjacentHTML('beforeend',r.items.map(a=>{items[a.id]=a;
+  if(view==='grid'&&a.cat==='Textures')return`<div class=card data-id=${a.id}><img loading=lazy src="${U('tex',{id:a.id,thumb:128})}" onerror="this.outerHTML='<div class=bad>⚠ decode fail</div>'"><span>${E(a.name)}</span></div>`;
+  if(view==='grid')return`<div class=card data-id=${a.id}><span style="font-size:26px;text-align:center">${{Models:'🧊',Audio:'🎵',Files:'📄',Skeletons:'🦴'}[a.cat]||'🎞️'}</span><span>${E(a.name)}</span></div>`;
+  return`<div class=row data-id=${a.id}>${E(a.name)}<small>${a.cls} · ${(a.size/1024).toFixed(1)} KB · ${E(a.rel)}</small></div>`}).join(''));
+ off+=r.items.length;$('#more')?.remove();
+ if(off<tot)$('#list').insertAdjacentHTML('beforeend','<button id=more style="width:100%;margin-top:8px">Load more ('+(tot-off)+')</button>'),$('#more').onclick=()=>load(false);
+ if(!tot)$('#list').innerHTML='<p style=color:var(--m)>Koi asset nahi mila. 📁 dabake apna unpacked folder chuno (Termux me pehle: termux-setup-storage).</p>'}
+$('#list').onclick=e=>{const c=e.target.closest('[data-id]');if(c)openAsset(items[c.dataset.id])};
+let ACL=false;
+async function poll(){const s=await J('status');counts=s.counts;ACL=s.acl;tabs();$('#warn').textContent=s.missing?'⚠ '+s.missing+' asset ka .uexp missing hai (ye open nahi honge)':'';
+ $('#prog').style.width=s.scanning?(100*s.done/Math.max(1,s.total))+'%':'0';
+ if(s.roots[0]&&!$('#path').value)$('#path').placeholder=s.roots.join(', ');
+ if(s.scanning)setTimeout(poll,700);else load(true)}
+// ---------------- viewer
+class Viewer{
+ constructor(el){this.r=new THREE.WebGLRenderer({antialias:true,alpha:true});this.r.setPixelRatio(Math.min(devicePixelRatio,2));el.prepend(this.r.domElement);this.el=el;
+  this.s=new THREE.Scene();this.cam=new THREE.PerspectiveCamera(45,1,.01,5000);this.c=new OrbitControls(this.cam,this.r.domElement);this.c.enableDamping=true;
+  this.s.add(new THREE.HemisphereLight(0xffffff,0x334455,2.4));const d=new THREE.DirectionalLight(0xffffff,2.2);d.position.set(3,5,4);this.s.add(d);
+  this.grid=new THREE.GridHelper(10,20,0x44506a,0x262f45);this.s.add(this.grid);this.clk=new THREE.Clock();this.alive=true;
+  const loop=()=>{if(!this.alive)return;requestAnimationFrame(loop);const w=el.clientWidth,h=el.clientHeight;
+   if(this.r.domElement.width!==w*this.r.getPixelRatio()){this.r.setSize(w,h,false);this.cam.aspect=w/h;this.cam.updateProjectionMatrix()}
+   this.mixer?.update(this.clk.getDelta());this.c.update();this.r.render(this.s,this.cam)};loop()}
+ async load(url,soft){const msg=$('#vmsg'),tk=this.tok=(this.tok||0)+1;msg.textContent='Loading… (pehli baar convert hone me time lagta hai)';
+  try{const r=await fetch(url);if(!r.ok){let m='';try{m=(await r.json()).error}catch(_){}throw Error(m||'HTTP '+r.status)}
+   const g=await new GLTFLoader().parseAsync(await r.arrayBuffer(),'');if(tk!==this.tok)return;
+   if(this.m)this.s.remove(this.m);if(this.sk)this.s.remove(this.sk);this.sk=null;this.m=g.scene;this.s.add(this.m);this.mixer=null;this.act=null;
+   this.m.traverse(o=>{if(o.isSkinnedMesh)o.frustumCulled=false});
+   if(g.animations.length){this.mixer=new THREE.AnimationMixer(this.m);this.act=this.mixer.clipAction(g.animations[0]);this.act.play()}
+   this.fit();msg.textContent='';if(soft)$('#vnote').textContent='';return g}catch(e){if(tk!==this.tok)return;if(soft){msg.textContent='';$('#vnote').textContent='⚠ '+(e.message||e)}else msg.innerHTML='<span class=err>'+E(e.message||e)+'</span>'}}
+ fit(){const b=new THREE.Box3().setFromObject(this.m),sz=b.getSize(new THREE.Vector3()),c=b.getCenter(new THREE.Vector3()),r=Math.max(sz.x,sz.y,sz.z)||1;
+  this.m.position.sub(new THREE.Vector3(c.x,b.min.y,c.z));this.grid.scale.setScalar(r/10);this.reset=()=>{this.cam.position.set(r*1.2,r*.9,r*1.6);this.cam.near=r/100;this.cam.far=r*100;this.cam.updateProjectionMatrix();this.c.target.set(0,sz.y/2,0);this.c.update()};this.reset()}
+ stick(pts,bones){const v=[];bones.forEach((b,i)=>{if(b[1]>=0&&b[1]<i)v.push(...pts[b[1]],...pts[i])});
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.Float32BufferAttribute(pts.flat(),3));
+  const grp=new THREE.Group();grp.add(new THREE.LineSegments(g,new THREE.LineBasicMaterial({color:0x66ccff})),new THREE.Points(pg,new THREE.PointsMaterial({color:0xfbbf24,size:.03})));
+  if(this.m)this.s.remove(this.m);this.m=grp;this.s.add(grp);this.fit()}
+ wire(on){this.m?.traverse(o=>{if(o.isMesh)[].concat(o.material).forEach(m=>m.wireframe=on)})}
+ skel(on){if(this.sk){this.s.remove(this.sk);this.sk=null}if(on&&this.m){this.sk=new THREE.SkeletonHelper(this.m);this.s.add(this.sk)}}
+ toggle(){if(!this.act)return;this.act.paused=!this.act.paused;return this.act.paused}
+ obj(name){const t=new OBJExporter().parse(this.m),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t]));a.download=name+'.obj';a.click()}
+ dispose(){this.alive=false;this.r.dispose();this.r.domElement.remove()}}
+function tools(){return`<div id=vnote class=err style=font-size:12px></div><div class=tools><button data-t=wire>Wireframe</button><button data-t=grid class=on>Grid</button><button data-t=skel>Skeleton</button><button data-t=reset>Reset view</button><button data-t=play>⏯ Play/Pause</button></div>`}
+function bindTools(){$('#dlg').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=b.dataset.t;
+ if(t==='reset')V.reset?.();else if(t==='play')V.toggle();else{b.classList.toggle('on');const on=b.classList.contains('on');
+ if(t==='wire')V.wire(on);if(t==='grid')V.grid.visible=on;if(t==='skel')V.skel(on)}})}
+const tbl=o=>'<table>'+Object.entries(o||{}).map(([k,v])=>`<tr><td>${E(k)}</td><td>${E(typeof v==='object'?JSON.stringify(v):v)}</td></tr>`).join('')+'</table>';
+function show(html){$('#dlg').innerHTML=html+(CUR?'<div class=sec>Raw data</div><div class=tools>'+(CUR.cat!=='Audio'&&CUR.cat!=='Files'?'<button id=pjb>📋 All properties (JSON)</button>':'')+'<button id=tmb>🕒 Dates & times</button></div><pre id=pjo style="display:none"></pre>':'');$('#modal').classList.add('show');
+ const tb=$('#tmb');if(tb)tb.onclick=()=>{const a=CUR;openTimes(a,false)};
+ const b=$('#pjb');if(b)b.onclick=async()=>{const o=$('#pjo');o.style.display='block';o.textContent='Loading…';try{o.textContent=JSON.stringify(await J('props',{id:CUR.id}),null,1)}catch(e){o.textContent=e.message}}}
+$('#x').onclick=()=>{CUR=null;$('#modal').classList.remove('show');V?.dispose();V=null;$('#dlg').innerHTML=''};
+async function playAnim(aid,mid){const g=await V.load(U('animglb',{id:aid,mesh:mid}),true);if(!g)return;
+ try{const s=await J('animstat',{id:aid,mesh:mid});if(s.skeleton_fallback)$('#vnote').textContent='⚠ Skeleton asset ('+s.skeleton+') folder me nahi mila - mesh ki bone order use hui, animation galat dikhe to wo skeleton unpack karo'}catch(_){}}
+let CUR=null;
+function openAsset(a){CUR=a;({Models:openModel,Textures:openTex,Audio:openAudio,Files:openFile,Skeletons:openSkel}[a.cat]||openAnim)(a)}
+async function openSkel(a){show(`<h3>${E(a.name)}</h3><small>${E(a.rel)}</small><div id=vw><div id=vmsg>Loading…</div></div><div class=tools><button data-t=grid class=on>Grid</button><button data-t=reset>Reset view</button></div><div id=si>Loading…</div>`);
+ V=new Viewer($('#vw'));bindTools();
+ try{const s=await J('skelinfo',{id:a.id});V.stick(s.points,s.bones);$('#vmsg').textContent='';
+  $('#si').innerHTML=`${tbl({bones:s.bones.length,sockets:s.sockets.length,'meshes using it':s.meshes,'animations using it':s.anims})}
+  <div class=sec>Slot groups</div>${s.slot_groups.map(g=>`<b>${E(g.GroupName)}</b> <small>${E((g.SlotNames||[]).join(', '))}</small><br>`).join('')||'<small>-</small>'}
+  <div class=sec>Sockets (${s.sockets.length})</div><table>${s.sockets.map(k=>`<tr><td>${E(k.name)}</td><td>${E(k.bone)}${k.loc?' · loc '+E(JSON.stringify(k.loc)):''}${k.rot?' · rot '+E(JSON.stringify(k.rot)):''}</td></tr>`).join('')}</table>
+  <div class=sec>Bones (${s.bones.length})</div><pre>${E(s.bones.map((b,i)=>i+' '+b[0]+(b[1]>=0?'  ← '+s.bones[b[1]][0]:'')+'   ['+b[2]+']').join('\n'))}</pre>`}catch(e){$('#si').innerHTML='<p class=err>'+E(e.message)+'</p>'}}
+async function openFile(a){show(`<h3>${E(a.name)}</h3><small>${E(a.rel)}</small><div id=fi>Loading…</div>`);
+ try{const r=await J('text',{id:a.id});$('#fi').innerHTML=`<div class=sec>${E(r.kind)}</div><pre style="max-height:70vh"></pre>`;$('#fi pre').textContent=r.text}catch(e){$('#fi').innerHTML='<p class=err>'+E(e.message)+'</p>'}}
+async function openAudio(a){show(`<h3>${E(a.name)}</h3><small>${E(a.rel)}</small><audio id=au controls style="width:100%;margin:8px 0"></audio><div id=ai>Loading…</div>`);
+ try{const r=await J('audioinfo',{id:a.id});
+  $('#ai').innerHTML=(r.decoder?'':'<p class=err>Vorbis wem decode ke liye: pkg install rust binutils &amp;&amp; pip install wem2ogg</p>')+r.items.slice(0,300).map(x=>`<div class=row data-n="${x.n}">▶ ${x.n===''?E(a.name):'wem '+x.n}<small>${(x.size/1024).toFixed(1)} KB · ${x.dur??'?'} s · ${x.rate||''} Hz · ch${x.ch||'?'} · codec ${x.codec||'?'}</small></div>`).join('')+(r.items.length>300?'<small>pehli 300 dikha rahe hain</small>':'');
+  $('#ai').onclick=async e=>{const c=e.target.closest('[data-n]');if(!c)return;const au=$('#au');au.onerror=()=>fetch(au.src).then(r=>r.json()).then(j=>alert(j.error)).catch(()=>0);au.src=U('audio',{id:a.id,n:c.dataset.n});try{await au.play()}catch(_){}}}catch(e){$('#ai').innerHTML='<p class=err>'+E(e.message)+'</p>'}}
+async function openTex(a){show(`<h3>${E(a.name)}</h3><small>${E(a.rel)}</small><div id=ti>Loading…</div>`);
+ try{const i=await J('texinfo',{id:a.id});
+  $('#ti').innerHTML=`<img class=big src="${U('tex',{id:a.id})}"><div class=tools><select id=mip>${i.mips.map((m,k)=>`<option value=${k}>mip${k} ${m[0]}×${m[1]}${m[2]?'':' (no data)'}</option>`).join('')}</select>
+  <button id=nz class="${i.auto_nz?'on':''}">Fix normal Z</button><a class=btn id=dlp href="${U('tex',{id:a.id,dl:1,name:a.name+'.png'})}">Download PNG</a></div>${tbl({format:i.format,size:i.w+'×'+i.h,...i.props})}`;
+  const re=()=>{const q={id:a.id,mip:$('#mip').value};q.nz=$('#nz').classList.contains('on')?1:0;$('.big').src=U('tex',q);$('#dlp').href=U('tex',{...q,dl:1,name:a.name+'.png'})};
+  $('#mip').onchange=re;$('#nz').onclick=()=>{$('#nz').classList.toggle('on');re()}}catch(e){$('#ti').innerHTML='<p class=err>'+E(e.message)+'</p>'}}
+async function openModel(a){show(`<h3>${E(a.name)}</h3><small>${E(a.rel)}</small><div id=vw><div id=vmsg>Loading…</div></div>${tools()}<div id=mi></div>`);
+ V=new Viewer($('#vw'));bindTools();V.load(U('model',{id:a.id}));
+ try{const i=await J('modelinfo',{id:a.id});
+  $('#mi').innerHTML=`<div class=dl><a class=btn href="${U('model',{id:a.id,dl:1,name:a.name+'.glb'})}">Download GLB</a><button id=obj>Download OBJ</button></div>
+  ${i.anims.length?`<div class=sec>Animations (${i.anims.length})</div><div class=tools><select id=an style="max-width:100%">${i.anims.map(x=>`<option value=${x.id}>${E(x.name)}</option>`).join('')}</select><button id=pa class=pri>Play</button></div>`:''}
+  ${i.missing&&i.missing.length?`<div class=sec>⚠ Folder me nahi mile (isliye safed/bina texture)</div><small class=err>${E(i.missing.join(', '))}</small>`:''}
+  <div class=sec>Textures of this model</div><div class=tools>${i.materials.flatMap(m=>m.textures).filter(t=>t.id).map(t=>`<span class=chip data-tex=${t.id}>${E(t.name)}</span>`).join('')||'<small>none found</small>'}</div>
+  <div class=sec>Materials</div>${i.materials.map(m=>`<b>${E(m.slot)}</b> <small>${E(m.material)}</small>${tbl({...Object.fromEntries(m.textures.map(t=>[t.param,t.name])),...m.scalars,...m.vectors})}`).join('')}
+  <div class=sec>Info</div>${tbl({kind:i.kind,skeleton:i.skeleton,bones:i.bones.length,...Object.fromEntries(i.lods.map((l,k)=>['LOD'+k,l.verts+' verts / '+l.tris+' tris']))})}
+  ${i.bones.length?`<div class=sec>Bones (${i.bones.length})</div><pre>${E(i.bones.map((b,k)=>k+' '+b[0]+(b[1]>=0?'  ← '+i.bones[b[1]][0]:'')).join('\n'))}</pre>`:''}`;
+  $('#obj').onclick=()=>V.obj(a.name);$('#mi').onclick=e=>{const t=e.target.dataset.tex;if(t)openAsset(items[t]||{id:t,name:'texture',rel:'',cat:'Textures'})};
+  if($('#pa')){$('#pa').onclick=()=>playAnim($('#an').value,a.id);if(ACL)$('#pa').click()}}catch(e){$('#mi').innerHTML='<p class=err>'+E(e.message)+'</p>'}}
+async function openAnim(a){show(`<h3>${E(a.name)}</h3><small>${E(a.rel)}</small><div id=vw><div id=vmsg>Mesh chuno aur Play dabao</div></div>${tools()}<div id=ai>Loading…</div>`);
+ V=new Viewer($('#vw'));bindTools();
+ try{const i=await J('animinfo',{id:a.id});
+  $('#ai').innerHTML=`<div class=tools><select id=ms>${i.meshes.map(x=>`<option value=${x.id}>${E(x.name)}</option>`).join('')||'<option value="">(is skeleton ka koi mesh folder me nahi)</option>'}</select><button id=pa class=pri>Play</button></div>
+  <div class=dl><a class=btn href="${U('animjson',{id:a.id,dl:1,name:a.name+'.anim.json'})}">Download anim.json</a><button id=dgb>🩺 Check</button></div>${tbl({skeleton:i.skeleton,'skeleton asset found':i.skeleton_asset,frames:i.frames,length:i.length})}`;
+  $('#pa').onclick=()=>$('#ms').value&&playAnim(a.id,$('#ms').value);$('#dgb').onclick=()=>diag({id:a.id})}catch(e){$('#ai').innerHTML='<p class=err>'+E(e.message)+'</p>'}}
+poll();
+</script></body></html>

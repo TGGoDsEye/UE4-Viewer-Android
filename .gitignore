@@ -1,0 +1,10 @@
+build/
+build_asan/
+.gradle/
+*.iml
+local.properties
+android/.gradle/
+android/app/build/
+android/build/
+.cxx/
+__pycache__/

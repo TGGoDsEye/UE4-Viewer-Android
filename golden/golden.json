@@ -1,0 +1,6885 @@
+{
+ "Pet_int_032_LikeStart": {
+  "cls": "AnimSequence",
+  "size": 10376,
+  "views": {
+   "name": "Pet_int_032_LikeStart",
+   "cat": "Animations",
+   "complete": false,
+   "views": [
+    {
+     "id": "info",
+     "label": "Info (frames, length, tracks)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "skeleton_anim",
+     "label": "Skeleton only",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset Pet_int_032_Skin_Skeleton"
+     ]
+    },
+    {
+     "id": "mesh_anim",
+     "label": "On mesh (0)",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset Pet_int_032_Skin_Skeleton",
+      "SkeletalMesh using Pet_int_032_Skin_Skeleton"
+     ]
+    }
+   ],
+   "missing": [
+    "SkeletalMesh using Pet_int_032_Skin_Skeleton",
+    "skeleton asset Pet_int_032_Skin_Skeleton"
+   ]
+  },
+  "info": {
+   "name": "Pet_int_032_LikeStart",
+   "skeleton": "Pet_int_032_Skin_Skeleton",
+   "frames": 32,
+   "length": 1.033333,
+   "meshes": [],
+   "skeleton_asset": false
+  }
+ },
+ "Weapon_M762_int_105_Base": {
+  "cls": "AnimSequence",
+  "size": 538,
+  "views": {
+   "name": "Weapon_M762_int_105_Base",
+   "cat": "Animations",
+   "complete": false,
+   "views": [
+    {
+     "id": "info",
+     "label": "Info (frames, length, tracks)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "skeleton_anim",
+     "label": "Skeleton only",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset WEP_M762_int_105_Skeleton"
+     ]
+    },
+    {
+     "id": "mesh_anim",
+     "label": "On mesh (0)",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset WEP_M762_int_105_Skeleton",
+      "SkeletalMesh using WEP_M762_int_105_Skeleton"
+     ]
+    }
+   ],
+   "missing": [
+    "SkeletalMesh using WEP_M762_int_105_Skeleton",
+    "skeleton asset WEP_M762_int_105_Skeleton"
+   ]
+  },
+  "info": {
+   "name": "Weapon_M762_int_105_Base",
+   "skeleton": "WEP_M762_int_105_Skeleton",
+   "frames": 43,
+   "length": 0.7,
+   "meshes": [],
+   "skeleton_asset": false
+  }
+ },
+ "Weapon_M762_int_105_Reload_Tactical_FPP_Anim": {
+  "cls": "AnimSequence",
+  "size": 578,
+  "views": {
+   "name": "Weapon_M762_int_105_Reload_Tactical_FPP_Anim",
+   "cat": "Animations",
+   "complete": false,
+   "views": [
+    {
+     "id": "info",
+     "label": "Info (frames, length, tracks)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "skeleton_anim",
+     "label": "Skeleton only",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset WEP_M762_int_105_Skeleton"
+     ]
+    },
+    {
+     "id": "mesh_anim",
+     "label": "On mesh (0)",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset WEP_M762_int_105_Skeleton",
+      "SkeletalMesh using WEP_M762_int_105_Skeleton"
+     ]
+    }
+   ],
+   "missing": [
+    "SkeletalMesh using WEP_M762_int_105_Skeleton",
+    "skeleton asset WEP_M762_int_105_Skeleton"
+   ]
+  },
+  "info": {
+   "name": "Weapon_M762_int_105_Reload_Tactical_FPP_Anim",
+   "skeleton": "WEP_M762_int_105_Skeleton",
+   "frames": 71,
+   "length": 2.333333,
+   "meshes": [],
+   "skeleton_asset": false
+  }
+ },
+ "WEP_AKM_int_112_Fire_Anim": {
+  "cls": "AnimSequence",
+  "size": 571,
+  "views": {
+   "name": "WEP_AKM_int_112_Fire_Anim",
+   "cat": "Animations",
+   "complete": false,
+   "views": [
+    {
+     "id": "info",
+     "label": "Info (frames, length, tracks)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "skeleton_anim",
+     "label": "Skeleton only",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset WEP_AKM_int_126_Skeleton"
+     ]
+    },
+    {
+     "id": "mesh_anim",
+     "label": "On mesh (0)",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset WEP_AKM_int_126_Skeleton",
+      "SkeletalMesh using WEP_AKM_int_126_Skeleton"
+     ]
+    }
+   ],
+   "missing": [
+    "SkeletalMesh using WEP_AKM_int_126_Skeleton",
+    "skeleton asset WEP_AKM_int_126_Skeleton"
+   ]
+  },
+  "info": {
+   "name": "WEP_AKM_int_112_Fire_Anim",
+   "skeleton": "WEP_AKM_int_126_Skeleton",
+   "frames": 16,
+   "length": 0.5,
+   "meshes": [],
+   "skeleton_asset": false
+  }
+ },
+ "032-latvia_png": {
+  "cls": "PaperSprite",
+  "size": 424,
+  "views": {
+   "name": "032-latvia_png",
+   "cat": "Textures",
+   "complete": true,
+   "views": [
+    {
+     "id": "sprite",
+     "label": "Sprite",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "rgba_sha256": "cd9b664ad2763f2a30ef18acedc7e495252322eb6b145fe4980fdfdf819676e8",
+  "decoded_size": [
+   60,
+   60
+  ]
+ },
+ "T_icon_biankuang_png": {
+  "cls": "PaperSprite",
+  "size": 424,
+  "views": {
+   "name": "T_icon_biankuang_png",
+   "cat": "Textures",
+   "complete": true,
+   "views": [
+    {
+     "id": "sprite",
+     "label": "Sprite",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "rgba_sha256": "d92ce3922d39a007eabb62ecbc477fbb5e8adf98931aab3a1d66689adc2520ff",
+  "decoded_size": [
+   60,
+   60
+  ]
+ },
+ "T_icon_flag_-bermuda_png": {
+  "cls": "PaperSprite",
+  "size": 424,
+  "views": {
+   "name": "T_icon_flag_-bermuda_png",
+   "cat": "Textures",
+   "complete": true,
+   "views": [
+    {
+     "id": "sprite",
+     "label": "Sprite",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "rgba_sha256": "bc1731f3b82ce737b930c8de66cce0b7a4c8be86372d4c79700e2cf525bd766e",
+  "decoded_size": [
+   60,
+   60
+  ]
+ },
+ "T_icon_flag_afghanistan_png": {
+  "cls": "PaperSprite",
+  "size": 424,
+  "views": {
+   "name": "T_icon_flag_afghanistan_png",
+   "cat": "Textures",
+   "complete": true,
+   "views": [
+    {
+     "id": "sprite",
+     "label": "Sprite",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "rgba_sha256": "4364b3da7992817252f65067aa41f07000455ff9c4c77b94a8d3d226df76b347",
+  "decoded_size": [
+   60,
+   60
+  ]
+ },
+ "AT_F_Jacket_1048_int_DT": {
+  "cls": "SkeletalMesh",
+  "size": 589073,
+  "views": {
+   "name": "AT_F_Jacket_1048_int_DT",
+   "cat": "Models",
+   "complete": false,
+   "views": [
+    {
+     "id": "mesh",
+     "label": "Mesh",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "wireframe",
+     "label": "Wireframe",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "bones",
+     "label": "Bones (67)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "textured",
+     "label": "Textured",
+     "available": true,
+     "partial": true,
+     "needs": [
+      "material F_Body_01_A",
+      "material F_Leg_01_A",
+      "material M_Jacket_1048_int_A",
+      "material M_Jacket_1048_int_B",
+      "material M_Jacket_1048_int_C"
+     ]
+    },
+    {
+     "id": "animated",
+     "label": "Animated (0 anims)",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset CH_Base_SK_Skeleton",
+      "AnimSequence for CH_Base_SK_Skeleton"
+     ]
+    }
+   ],
+   "missing": [
+    "material F_Body_01_A",
+    "material F_Leg_01_A",
+    "material M_Jacket_1048_int_A",
+    "material M_Jacket_1048_int_B",
+    "material M_Jacket_1048_int_C"
+   ]
+  },
+  "info": {
+   "name": "AT_F_Jacket_1048_int_DT",
+   "kind": "SkeletalMesh",
+   "skeleton": "CH_Base_SK_Skeleton",
+   "bones": [
+    [
+     "Root",
+     -1
+    ],
+    [
+     "pelvis",
+     0
+    ],
+    [
+     "spine_01",
+     1
+    ],
+    [
+     "spine_02",
+     2
+    ],
+    [
+     "spine_03",
+     3
+    ],
+    [
+     "neck_01",
+     4
+    ],
+    [
+     "head",
+     5
+    ],
+    [
+     "hair_01",
+     6
+    ],
+    [
+     "hair_02",
+     7
+    ],
+    [
+     "hair_03",
+     8
+    ],
+    [
+     "hair_04",
+     9
+    ],
+    [
+     "L_eye",
+     6
+    ],
+    [
+     "R_eye",
+     6
+    ],
+    [
+     "clavicle_l",
+     4
+    ],
+    [
+     "upperarm_l",
+     13
+    ],
+    [
+     "lowerarm_l",
+     14
+    ],
+    [
+     "hand_l",
+     15
+    ],
+    [
+     "thumb_01_l",
+     16
+    ],
+    [
+     "thumb_02_l",
+     17
+    ],
+    [
+     "thumb_03_l",
+     18
+    ],
+    [
+     "index_01_l",
+     16
+    ],
+    [
+     "index_02_l",
+     20
+    ],
+    [
+     "index_03_l",
+     21
+    ],
+    [
+     "middle_01_l",
+     16
+    ],
+    [
+     "middle_02_l",
+     23
+    ],
+    [
+     "middle_03_l",
+     24
+    ],
+    [
+     "ring_01_l",
+     16
+    ],
+    [
+     "ring_02_l",
+     26
+    ],
+    [
+     "ring_03_l",
+     27
+    ],
+    [
+     "pinky_01_l",
+     16
+    ],
+    [
+     "pinky_02_l",
+     29
+    ],
+    [
+     "pinky_03_l",
+     30
+    ],
+    [
+     "item_l",
+     16
+    ],
+    [
+     "lowerarm_twist_01_l",
+     15
+    ],
+    [
+     "clavicle_r",
+     4
+    ],
+    [
+     "upperarm_r",
+     34
+    ],
+    [
+     "lowerarm_r",
+     35
+    ],
+    [
+     "hand_r",
+     36
+    ],
+    [
+     "thumb_01_r",
+     37
+    ],
+    [
+     "thumb_02_r",
+     38
+    ],
+    [
+     "thumb_03_r",
+     39
+    ],
+    [
+     "index_01_r",
+     37
+    ],
+    [
+     "index_02_r",
+     41
+    ],
+    [
+     "index_03_r",
+     42
+    ],
+    [
+     "middle_01_r",
+     37
+    ],
+    [
+     "middle_02_r",
+     44
+    ],
+    [
+     "middle_03_r",
+     45
+    ],
+    [
+     "ring_01_r",
+     37
+    ],
+    [
+     "ring_02_r",
+     47
+    ],
+    [
+     "ring_03_r",
+     48
+    ],
+    [
+     "pinky_01_r",
+     37
+    ],
+    [
+     "pinky_02_r",
+     50
+    ],
+    [
+     "pinky_03_r",
+     51
+    ],
+    [
+     "item_r",
+     37
+    ],
+    [
+     "lowerarm_twist_01_r",
+     36
+    ],
+    [
+     "thigh_l",
+     1
+    ],
+    [
+     "calf_l",
+     55
+    ],
+    [
+     "foot_l",
+     56
+    ],
+    [
+     "ball_l",
+     57
+    ],
+    [
+     "thigh_r",
+     1
+    ],
+    [
+     "calf_r",
+     59
+    ],
+    [
+     "foot_r",
+     60
+    ],
+    [
+     "ball_r",
+     61
+    ],
+    [
+     "ik_hand_root",
+     0
+    ],
+    [
+     "ik_hand_gun",
+     63
+    ],
+    [
+     "ik_hand_r",
+     64
+    ],
+    [
+     "ik_hand_l",
+     64
+    ]
+   ],
+   "anims": [],
+   "materials": [
+    {
+     "slot": "color1",
+     "material": "M_Jacket_1048_int_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color2",
+     "material": "M_Jacket_1048_int_B",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "skin2",
+     "material": "F_Leg_01_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "skin1",
+     "material": "F_Body_01_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color3",
+     "material": "M_Jacket_1048_int_C",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    }
+   ],
+   "missing": [
+    "material F_Body_01_A",
+    "material F_Leg_01_A",
+    "material M_Jacket_1048_int_A",
+    "material M_Jacket_1048_int_B",
+    "material M_Jacket_1048_int_C"
+   ],
+   "lods": [
+    {
+     "verts": 12841,
+     "tris": 19060
+    }
+   ]
+  },
+  "glb": {
+   "bytes": 818004,
+   "meshes": 1,
+   "nodes": 68,
+   "skins": 1,
+   "animations": 0,
+   "materials": 5,
+   "images": 0,
+   "prims": [
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12841
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12841
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12841
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12841
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12841
+    }
+   ]
+  }
+ },
+ "AT_F_Jacket_1090_int_DT": {
+  "cls": "SkeletalMesh",
+  "size": 646589,
+  "views": {
+   "name": "AT_F_Jacket_1090_int_DT",
+   "cat": "Models",
+   "complete": false,
+   "views": [
+    {
+     "id": "mesh",
+     "label": "Mesh",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "wireframe",
+     "label": "Wireframe",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "bones",
+     "label": "Bones (87)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "textured",
+     "label": "Textured",
+     "available": true,
+     "partial": true,
+     "needs": [
+      "material F_Leg_01_A",
+      "material M_Jacket_1090_int_A",
+      "material M_Jacket_1090_int_B",
+      "material M_Jacket_1090_int_C"
+     ]
+    },
+    {
+     "id": "animated",
+     "label": "Animated (0 anims)",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset AT_M_Jacket_1090_int_Skeleton",
+      "AnimSequence for AT_M_Jacket_1090_int_Skeleton"
+     ]
+    }
+   ],
+   "missing": [
+    "material F_Leg_01_A",
+    "material M_Jacket_1090_int_A",
+    "material M_Jacket_1090_int_B",
+    "material M_Jacket_1090_int_C"
+   ]
+  },
+  "info": {
+   "name": "AT_F_Jacket_1090_int_DT",
+   "kind": "SkeletalMesh",
+   "skeleton": "AT_M_Jacket_1090_int_Skeleton",
+   "bones": [
+    [
+     "Root",
+     -1
+    ],
+    [
+     "pelvis",
+     0
+    ],
+    [
+     "spine_01",
+     1
+    ],
+    [
+     "spine_02",
+     2
+    ],
+    [
+     "spine_03",
+     3
+    ],
+    [
+     "neck_01",
+     4
+    ],
+    [
+     "head",
+     5
+    ],
+    [
+     "hair_01",
+     6
+    ],
+    [
+     "hair_02",
+     7
+    ],
+    [
+     "hair_03",
+     8
+    ],
+    [
+     "hair_04",
+     9
+    ],
+    [
+     "L_eye",
+     6
+    ],
+    [
+     "R_eye",
+     6
+    ],
+    [
+     "clavicle_l",
+     4
+    ],
+    [
+     "upperarm_l",
+     13
+    ],
+    [
+     "lowerarm_l",
+     14
+    ],
+    [
+     "hand_l",
+     15
+    ],
+    [
+     "thumb_01_l",
+     16
+    ],
+    [
+     "thumb_02_l",
+     17
+    ],
+    [
+     "thumb_03_l",
+     18
+    ],
+    [
+     "index_01_l",
+     16
+    ],
+    [
+     "index_02_l",
+     20
+    ],
+    [
+     "index_03_l",
+     21
+    ],
+    [
+     "middle_01_l",
+     16
+    ],
+    [
+     "middle_02_l",
+     23
+    ],
+    [
+     "middle_03_l",
+     24
+    ],
+    [
+     "ring_01_l",
+     16
+    ],
+    [
+     "ring_02_l",
+     26
+    ],
+    [
+     "ring_03_l",
+     27
+    ],
+    [
+     "pinky_01_l",
+     16
+    ],
+    [
+     "pinky_02_l",
+     29
+    ],
+    [
+     "pinky_03_l",
+     30
+    ],
+    [
+     "item_l",
+     16
+    ],
+    [
+     "lowerarm_twist_01_l",
+     15
+    ],
+    [
+     "clavicle_r",
+     4
+    ],
+    [
+     "upperarm_r",
+     34
+    ],
+    [
+     "lowerarm_r",
+     35
+    ],
+    [
+     "hand_r",
+     36
+    ],
+    [
+     "thumb_01_r",
+     37
+    ],
+    [
+     "thumb_02_r",
+     38
+    ],
+    [
+     "thumb_03_r",
+     39
+    ],
+    [
+     "index_01_r",
+     37
+    ],
+    [
+     "index_02_r",
+     41
+    ],
+    [
+     "index_03_r",
+     42
+    ],
+    [
+     "middle_01_r",
+     37
+    ],
+    [
+     "middle_02_r",
+     44
+    ],
+    [
+     "middle_03_r",
+     45
+    ],
+    [
+     "ring_01_r",
+     37
+    ],
+    [
+     "ring_02_r",
+     47
+    ],
+    [
+     "ring_03_r",
+     48
+    ],
+    [
+     "pinky_01_r",
+     37
+    ],
+    [
+     "pinky_02_r",
+     50
+    ],
+    [
+     "pinky_03_r",
+     51
+    ],
+    [
+     "item_r",
+     37
+    ],
+    [
+     "lowerarm_twist_01_r",
+     36
+    ],
+    [
+     "Feather_F01",
+     4
+    ],
+    [
+     "Feather_F02",
+     4
+    ],
+    [
+     "Feather_B01",
+     4
+    ],
+    [
+     "Feather_B02",
+     4
+    ],
+    [
+     "Feather_B03",
+     4
+    ],
+    [
+     "Feather_B04",
+     4
+    ],
+    [
+     "Feather_B05",
+     4
+    ],
+    [
+     "Feather_B06",
+     4
+    ],
+    [
+     "coat_01",
+     4
+    ],
+    [
+     "coat_02",
+     63
+    ],
+    [
+     "coat_03",
+     64
+    ],
+    [
+     "thigh_l",
+     1
+    ],
+    [
+     "calf_l",
+     66
+    ],
+    [
+     "foot_l",
+     67
+    ],
+    [
+     "ball_l",
+     68
+    ],
+    [
+     "thigh_r",
+     1
+    ],
+    [
+     "calf_r",
+     70
+    ],
+    [
+     "foot_r",
+     71
+    ],
+    [
+     "ball_r",
+     72
+    ],
+    [
+     "skirt_BR01",
+     1
+    ],
+    [
+     "skirt_BR02",
+     74
+    ],
+    [
+     "skirt_BR03",
+     75
+    ],
+    [
+     "skirt_BL01",
+     1
+    ],
+    [
+     "skirt_BL02",
+     77
+    ],
+    [
+     "skirt_BL03",
+     78
+    ],
+    [
+     "skirt_FL01",
+     1
+    ],
+    [
+     "skirt_FL02",
+     80
+    ],
+    [
+     "skirt_FL03",
+     81
+    ],
+    [
+     "ik_hand_root",
+     0
+    ],
+    [
+     "ik_hand_gun",
+     83
+    ],
+    [
+     "ik_hand_r",
+     84
+    ],
+    [
+     "ik_hand_l",
+     84
+    ]
+   ],
+   "anims": [],
+   "materials": [
+    {
+     "slot": "color1",
+     "material": "M_Jacket_1090_int_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color3",
+     "material": "M_Jacket_1090_int_C",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color2",
+     "material": "M_Jacket_1090_int_B",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color8",
+     "material": "M_Jacket_1090_int_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "skin2",
+     "material": "F_Leg_01_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    }
+   ],
+   "missing": [
+    "material F_Leg_01_A",
+    "material M_Jacket_1090_int_A",
+    "material M_Jacket_1090_int_B",
+    "material M_Jacket_1090_int_C"
+   ],
+   "lods": [
+    {
+     "verts": 14372,
+     "tris": 19236
+    }
+   ]
+  },
+  "glb": {
+   "bytes": 891396,
+   "meshes": 1,
+   "nodes": 88,
+   "skins": 1,
+   "animations": 0,
+   "materials": 5,
+   "images": 0,
+   "prims": [
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 14372
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 14372
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 14372
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 14372
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 14372
+    }
+   ]
+  }
+ },
+ "AT_F_Jacket_1101_int_DT": {
+  "cls": "SkeletalMesh",
+  "size": 576963,
+  "views": {
+   "name": "AT_F_Jacket_1101_int_DT",
+   "cat": "Models",
+   "complete": false,
+   "views": [
+    {
+     "id": "mesh",
+     "label": "Mesh",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "wireframe",
+     "label": "Wireframe",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "bones",
+     "label": "Bones (85)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "textured",
+     "label": "Textured",
+     "available": true,
+     "partial": true,
+     "needs": [
+      "material M_Jacket_1101_int_A",
+      "material M_Jacket_1101_int_B",
+      "material M_Jacket_1101_int_C"
+     ]
+    },
+    {
+     "id": "animated",
+     "label": "Animated (0 anims)",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset AT_M_Jacket_1101_int_Skeleton",
+      "AnimSequence for AT_M_Jacket_1101_int_Skeleton"
+     ]
+    }
+   ],
+   "missing": [
+    "material M_Jacket_1101_int_A",
+    "material M_Jacket_1101_int_B",
+    "material M_Jacket_1101_int_C"
+   ]
+  },
+  "info": {
+   "name": "AT_F_Jacket_1101_int_DT",
+   "kind": "SkeletalMesh",
+   "skeleton": "AT_M_Jacket_1101_int_Skeleton",
+   "bones": [
+    [
+     "Root",
+     -1
+    ],
+    [
+     "pelvis",
+     0
+    ],
+    [
+     "spine_01",
+     1
+    ],
+    [
+     "spine_02",
+     2
+    ],
+    [
+     "spine_03",
+     3
+    ],
+    [
+     "neck_01",
+     4
+    ],
+    [
+     "head",
+     5
+    ],
+    [
+     "hair_01",
+     6
+    ],
+    [
+     "hair_02",
+     7
+    ],
+    [
+     "hair_03",
+     8
+    ],
+    [
+     "hair_04",
+     9
+    ],
+    [
+     "L_eye",
+     6
+    ],
+    [
+     "R_eye",
+     6
+    ],
+    [
+     "clavicle_l",
+     4
+    ],
+    [
+     "upperarm_l",
+     13
+    ],
+    [
+     "lowerarm_l",
+     14
+    ],
+    [
+     "hand_l",
+     15
+    ],
+    [
+     "thumb_01_l",
+     16
+    ],
+    [
+     "thumb_02_l",
+     17
+    ],
+    [
+     "thumb_03_l",
+     18
+    ],
+    [
+     "index_01_l",
+     16
+    ],
+    [
+     "index_02_l",
+     20
+    ],
+    [
+     "index_03_l",
+     21
+    ],
+    [
+     "middle_01_l",
+     16
+    ],
+    [
+     "middle_02_l",
+     23
+    ],
+    [
+     "middle_03_l",
+     24
+    ],
+    [
+     "ring_01_l",
+     16
+    ],
+    [
+     "ring_02_l",
+     26
+    ],
+    [
+     "ring_03_l",
+     27
+    ],
+    [
+     "pinky_01_l",
+     16
+    ],
+    [
+     "pinky_02_l",
+     29
+    ],
+    [
+     "pinky_03_l",
+     30
+    ],
+    [
+     "item_l",
+     16
+    ],
+    [
+     "lowerarm_twist_01_l",
+     15
+    ],
+    [
+     "clavicle_r",
+     4
+    ],
+    [
+     "upperarm_r",
+     34
+    ],
+    [
+     "lowerarm_r",
+     35
+    ],
+    [
+     "hand_r",
+     36
+    ],
+    [
+     "thumb_01_r",
+     37
+    ],
+    [
+     "thumb_02_r",
+     38
+    ],
+    [
+     "thumb_03_r",
+     39
+    ],
+    [
+     "index_01_r",
+     37
+    ],
+    [
+     "index_02_r",
+     41
+    ],
+    [
+     "index_03_r",
+     42
+    ],
+    [
+     "middle_01_r",
+     37
+    ],
+    [
+     "middle_02_r",
+     44
+    ],
+    [
+     "middle_03_r",
+     45
+    ],
+    [
+     "ring_01_r",
+     37
+    ],
+    [
+     "ring_02_r",
+     47
+    ],
+    [
+     "ring_03_r",
+     48
+    ],
+    [
+     "pinky_01_r",
+     37
+    ],
+    [
+     "pinky_02_r",
+     50
+    ],
+    [
+     "pinky_03_r",
+     51
+    ],
+    [
+     "item_r",
+     37
+    ],
+    [
+     "lowerarm_twist_01_r",
+     36
+    ],
+    [
+     "coat_L01",
+     4
+    ],
+    [
+     "coat_L02",
+     55
+    ],
+    [
+     "coat_L03",
+     56
+    ],
+    [
+     "coat_L04",
+     57
+    ],
+    [
+     "coat_R01",
+     4
+    ],
+    [
+     "coat_R02",
+     59
+    ],
+    [
+     "coat_R03",
+     60
+    ],
+    [
+     "coat_R04",
+     61
+    ],
+    [
+     "thigh_l",
+     1
+    ],
+    [
+     "calf_l",
+     63
+    ],
+    [
+     "foot_l",
+     64
+    ],
+    [
+     "ball_l",
+     65
+    ],
+    [
+     "thigh_r",
+     1
+    ],
+    [
+     "calf_r",
+     67
+    ],
+    [
+     "foot_r",
+     68
+    ],
+    [
+     "ball_r",
+     69
+    ],
+    [
+     "skirt_R01",
+     1
+    ],
+    [
+     "skirt_L01",
+     1
+    ],
+    [
+     "skirt_FL01",
+     1
+    ],
+    [
+     "skirt_FL02",
+     73
+    ],
+    [
+     "skirt_FR01",
+     1
+    ],
+    [
+     "skirt_FR02",
+     75
+    ],
+    [
+     "skirt_BR01",
+     1
+    ],
+    [
+     "skirt_BR02",
+     77
+    ],
+    [
+     "skirt_BL01",
+     1
+    ],
+    [
+     "skirt_BL02",
+     79
+    ],
+    [
+     "ik_hand_root",
+     0
+    ],
+    [
+     "ik_hand_gun",
+     81
+    ],
+    [
+     "ik_hand_r",
+     82
+    ],
+    [
+     "ik_hand_l",
+     82
+    ]
+   ],
+   "anims": [],
+   "materials": [
+    {
+     "slot": "color2",
+     "material": "M_Jacket_1101_int_B",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color1",
+     "material": "M_Jacket_1101_int_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color3",
+     "material": "M_Jacket_1101_int_C",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    }
+   ],
+   "missing": [
+    "material M_Jacket_1101_int_A",
+    "material M_Jacket_1101_int_B",
+    "material M_Jacket_1101_int_C"
+   ],
+   "lods": [
+    {
+     "verts": 12662,
+     "tris": 17996
+    }
+   ]
+  },
+  "glb": {
+   "bytes": 800144,
+   "meshes": 1,
+   "nodes": 86,
+   "skins": 1,
+   "animations": 0,
+   "materials": 3,
+   "images": 0,
+   "prims": [
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12662
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12662
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12662
+    }
+   ]
+  }
+ },
+ "AT_F_Jacket_1102_int_DT": {
+  "cls": "SkeletalMesh",
+  "size": 597192,
+  "views": {
+   "name": "AT_F_Jacket_1102_int_DT",
+   "cat": "Models",
+   "complete": false,
+   "views": [
+    {
+     "id": "mesh",
+     "label": "Mesh",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "wireframe",
+     "label": "Wireframe",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "bones",
+     "label": "Bones (67)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "textured",
+     "label": "Textured",
+     "available": true,
+     "partial": true,
+     "needs": [
+      "material F_Body_01_A",
+      "material M_Jacket_1102_int_A",
+      "material M_Jacket_1102_int_B",
+      "material M_Jacket_1102_int_C"
+     ]
+    },
+    {
+     "id": "animated",
+     "label": "Animated (0 anims)",
+     "available": false,
+     "partial": false,
+     "needs": [
+      "skeleton asset CH_Base_SK_Skeleton",
+      "AnimSequence for CH_Base_SK_Skeleton"
+     ]
+    }
+   ],
+   "missing": [
+    "material F_Body_01_A",
+    "material M_Jacket_1102_int_A",
+    "material M_Jacket_1102_int_B",
+    "material M_Jacket_1102_int_C"
+   ]
+  },
+  "info": {
+   "name": "AT_F_Jacket_1102_int_DT",
+   "kind": "SkeletalMesh",
+   "skeleton": "CH_Base_SK_Skeleton",
+   "bones": [
+    [
+     "Root",
+     -1
+    ],
+    [
+     "pelvis",
+     0
+    ],
+    [
+     "spine_01",
+     1
+    ],
+    [
+     "spine_02",
+     2
+    ],
+    [
+     "spine_03",
+     3
+    ],
+    [
+     "neck_01",
+     4
+    ],
+    [
+     "head",
+     5
+    ],
+    [
+     "hair_01",
+     6
+    ],
+    [
+     "hair_02",
+     7
+    ],
+    [
+     "hair_03",
+     8
+    ],
+    [
+     "hair_04",
+     9
+    ],
+    [
+     "L_eye",
+     6
+    ],
+    [
+     "R_eye",
+     6
+    ],
+    [
+     "clavicle_l",
+     4
+    ],
+    [
+     "upperarm_l",
+     13
+    ],
+    [
+     "lowerarm_l",
+     14
+    ],
+    [
+     "hand_l",
+     15
+    ],
+    [
+     "thumb_01_l",
+     16
+    ],
+    [
+     "thumb_02_l",
+     17
+    ],
+    [
+     "thumb_03_l",
+     18
+    ],
+    [
+     "index_01_l",
+     16
+    ],
+    [
+     "index_02_l",
+     20
+    ],
+    [
+     "index_03_l",
+     21
+    ],
+    [
+     "middle_01_l",
+     16
+    ],
+    [
+     "middle_02_l",
+     23
+    ],
+    [
+     "middle_03_l",
+     24
+    ],
+    [
+     "ring_01_l",
+     16
+    ],
+    [
+     "ring_02_l",
+     26
+    ],
+    [
+     "ring_03_l",
+     27
+    ],
+    [
+     "pinky_01_l",
+     16
+    ],
+    [
+     "pinky_02_l",
+     29
+    ],
+    [
+     "pinky_03_l",
+     30
+    ],
+    [
+     "item_l",
+     16
+    ],
+    [
+     "lowerarm_twist_01_l",
+     15
+    ],
+    [
+     "clavicle_r",
+     4
+    ],
+    [
+     "upperarm_r",
+     34
+    ],
+    [
+     "lowerarm_r",
+     35
+    ],
+    [
+     "hand_r",
+     36
+    ],
+    [
+     "thumb_01_r",
+     37
+    ],
+    [
+     "thumb_02_r",
+     38
+    ],
+    [
+     "thumb_03_r",
+     39
+    ],
+    [
+     "index_01_r",
+     37
+    ],
+    [
+     "index_02_r",
+     41
+    ],
+    [
+     "index_03_r",
+     42
+    ],
+    [
+     "middle_01_r",
+     37
+    ],
+    [
+     "middle_02_r",
+     44
+    ],
+    [
+     "middle_03_r",
+     45
+    ],
+    [
+     "ring_01_r",
+     37
+    ],
+    [
+     "ring_02_r",
+     47
+    ],
+    [
+     "ring_03_r",
+     48
+    ],
+    [
+     "pinky_01_r",
+     37
+    ],
+    [
+     "pinky_02_r",
+     50
+    ],
+    [
+     "pinky_03_r",
+     51
+    ],
+    [
+     "item_r",
+     37
+    ],
+    [
+     "lowerarm_twist_01_r",
+     36
+    ],
+    [
+     "thigh_l",
+     1
+    ],
+    [
+     "calf_l",
+     55
+    ],
+    [
+     "foot_l",
+     56
+    ],
+    [
+     "ball_l",
+     57
+    ],
+    [
+     "thigh_r",
+     1
+    ],
+    [
+     "calf_r",
+     59
+    ],
+    [
+     "foot_r",
+     60
+    ],
+    [
+     "ball_r",
+     61
+    ],
+    [
+     "ik_hand_root",
+     0
+    ],
+    [
+     "ik_hand_gun",
+     63
+    ],
+    [
+     "ik_hand_r",
+     64
+    ],
+    [
+     "ik_hand_l",
+     64
+    ]
+   ],
+   "anims": [],
+   "materials": [
+    {
+     "slot": "color2",
+     "material": "M_Jacket_1102_int_B",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color1",
+     "material": "M_Jacket_1102_int_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "color3",
+     "material": "M_Jacket_1102_int_C",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    },
+    {
+     "slot": "skin1",
+     "material": "F_Body_01_A",
+     "textures": [],
+     "scalars": {},
+     "vectors": {}
+    }
+   ],
+   "missing": [
+    "material F_Body_01_A",
+    "material M_Jacket_1102_int_A",
+    "material M_Jacket_1102_int_B",
+    "material M_Jacket_1102_int_C"
+   ],
+   "lods": [
+    {
+     "verts": 12952,
+     "tris": 19787
+    }
+   ]
+  },
+  "glb": {
+   "bytes": 831592,
+   "meshes": 1,
+   "nodes": 68,
+   "skins": 1,
+   "animations": 0,
+   "materials": 4,
+   "images": 0,
+   "prims": [
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12952
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12952
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12952
+    },
+    {
+     "attr": [
+      "JOINTS_0",
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0",
+      "WEIGHTS_0"
+     ],
+     "count": 12952
+    }
+   ]
+  }
+ },
+ "F_Hair_02_FX_Skeleton": {
+  "cls": "Skeleton",
+  "size": 8960,
+  "views": {
+   "name": "F_Hair_02_FX_Skeleton",
+   "cat": "Skeletons",
+   "complete": true,
+   "views": [
+    {
+     "id": "bones",
+     "label": "Bones + sockets",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "with_mesh",
+     "label": "On mesh",
+     "available": true,
+     "partial": false,
+     "needs": [
+      "SkeletalMesh using F_Hair_02_FX_Skeleton"
+     ]
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "F_Hair_02_FX_Skeleton",
+   "bones": [
+    [
+     "Root",
+     -1,
+     "Animation"
+    ],
+    [
+     "pelvis",
+     0,
+     "Animation"
+    ],
+    [
+     "spine_01",
+     1,
+     "Animation"
+    ],
+    [
+     "spine_02",
+     2,
+     "Animation"
+    ],
+    [
+     "spine_03",
+     3,
+     "Animation"
+    ],
+    [
+     "neck_01",
+     4,
+     "Animation"
+    ],
+    [
+     "head",
+     5,
+     "Animation"
+    ],
+    [
+     "hair_01",
+     6,
+     "Animation"
+    ],
+    [
+     "hair_02",
+     7,
+     "Animation"
+    ],
+    [
+     "hair_03",
+     8,
+     "Animation"
+    ],
+    [
+     "hair_04",
+     9,
+     "Animation"
+    ],
+    [
+     "L_eye",
+     6,
+     "Animation"
+    ],
+    [
+     "R_eye",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair00",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair01",
+     13,
+     "Animation"
+    ],
+    [
+     "Hair02",
+     14,
+     "Animation"
+    ],
+    [
+     "Hair03",
+     15,
+     "Animation"
+    ],
+    [
+     "Hair04",
+     16,
+     "Animation"
+    ],
+    [
+     "Hair_R01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_R02",
+     18,
+     "Animation"
+    ],
+    [
+     "Hair_R03",
+     18,
+     "Animation"
+    ],
+    [
+     "Hair_L01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_L02",
+     21,
+     "Animation"
+    ],
+    [
+     "Hair_L03",
+     21,
+     "Animation"
+    ],
+    [
+     "clavicle_l",
+     4,
+     "Animation"
+    ],
+    [
+     "upperarm_l",
+     24,
+     "Animation"
+    ],
+    [
+     "lowerarm_l",
+     25,
+     "Animation"
+    ],
+    [
+     "hand_l",
+     26,
+     "Animation"
+    ],
+    [
+     "thumb_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "thumb_02_l",
+     28,
+     "Animation"
+    ],
+    [
+     "thumb_03_l",
+     29,
+     "Animation"
+    ],
+    [
+     "index_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "index_02_l",
+     31,
+     "Animation"
+    ],
+    [
+     "index_03_l",
+     32,
+     "Animation"
+    ],
+    [
+     "middle_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "middle_02_l",
+     34,
+     "Animation"
+    ],
+    [
+     "middle_03_l",
+     35,
+     "Animation"
+    ],
+    [
+     "ring_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "ring_02_l",
+     37,
+     "Animation"
+    ],
+    [
+     "ring_03_l",
+     38,
+     "Animation"
+    ],
+    [
+     "pinky_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "pinky_02_l",
+     40,
+     "Animation"
+    ],
+    [
+     "pinky_03_l",
+     41,
+     "Animation"
+    ],
+    [
+     "item_l",
+     27,
+     "Animation"
+    ],
+    [
+     "lowerarm_twist_01_l",
+     26,
+     "Animation"
+    ],
+    [
+     "clavicle_r",
+     4,
+     "Animation"
+    ],
+    [
+     "upperarm_r",
+     45,
+     "Animation"
+    ],
+    [
+     "lowerarm_r",
+     46,
+     "Animation"
+    ],
+    [
+     "hand_r",
+     47,
+     "Animation"
+    ],
+    [
+     "thumb_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "thumb_02_r",
+     49,
+     "Animation"
+    ],
+    [
+     "thumb_03_r",
+     50,
+     "Animation"
+    ],
+    [
+     "index_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "index_02_r",
+     52,
+     "Animation"
+    ],
+    [
+     "index_03_r",
+     53,
+     "Animation"
+    ],
+    [
+     "middle_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "middle_02_r",
+     55,
+     "Animation"
+    ],
+    [
+     "middle_03_r",
+     56,
+     "Animation"
+    ],
+    [
+     "ring_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "ring_02_r",
+     58,
+     "Animation"
+    ],
+    [
+     "ring_03_r",
+     59,
+     "Animation"
+    ],
+    [
+     "pinky_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "pinky_02_r",
+     61,
+     "Animation"
+    ],
+    [
+     "pinky_03_r",
+     62,
+     "Animation"
+    ],
+    [
+     "item_r",
+     48,
+     "Animation"
+    ],
+    [
+     "lowerarm_twist_01_r",
+     47,
+     "Animation"
+    ],
+    [
+     "thigh_l",
+     1,
+     "Animation"
+    ],
+    [
+     "calf_l",
+     66,
+     "Animation"
+    ],
+    [
+     "foot_l",
+     67,
+     "Animation"
+    ],
+    [
+     "ball_l",
+     68,
+     "Animation"
+    ],
+    [
+     "thigh_r",
+     1,
+     "Animation"
+    ],
+    [
+     "calf_r",
+     70,
+     "Animation"
+    ],
+    [
+     "foot_r",
+     71,
+     "Animation"
+    ],
+    [
+     "ball_r",
+     72,
+     "Animation"
+    ],
+    [
+     "ik_hand_root",
+     0,
+     "Animation"
+    ],
+    [
+     "ik_hand_gun",
+     74,
+     "Animation"
+    ],
+    [
+     "ik_hand_r",
+     75,
+     "Animation"
+    ],
+    [
+     "ik_hand_l",
+     75,
+     "Animation"
+    ]
+   ],
+   "points": [
+    [
+     0.0,
+     0.0001,
+     -0.0
+    ],
+    [
+     0.0,
+     0.9664,
+     0.0083
+    ],
+    [
+     0.0,
+     1.0613,
+     0.0082
+    ],
+    [
+     0.0,
+     1.1421,
+     0.0081
+    ],
+    [
+     0.0,
+     1.2991,
+     -0.0056
+    ],
+    [
+     0.0,
+     1.5254,
+     -0.0264
+    ],
+    [
+     0.0,
+     1.5959,
+     -0.0158
+    ],
+    [
+     -0.0,
+     1.7114,
+     -0.1099
+    ],
+    [
+     -0.0,
+     1.7053,
+     -0.1614
+    ],
+    [
+     -0.0,
+     1.6279,
+     -0.1899
+    ],
+    [
+     -0.0,
+     1.5474,
+     -0.1867
+    ],
+    [
+     0.034,
+     1.687,
+     0.075
+    ],
+    [
+     -0.034,
+     1.687,
+     0.075
+    ],
+    [
+     -0.0,
+     1.7114,
+     -0.1099
+    ],
+    [
+     -0.005,
+     1.7138,
+     -0.1559
+    ],
+    [
+     -0.005,
+     1.6735,
+     -0.1923
+    ],
+    [
+     -0.005,
+     1.6017,
+     -0.1981
+    ],
+    [
+     -0.005,
+     1.5305,
+     -0.1965
+    ],
+    [
+     -0.0779,
+     1.666,
+     0.0303
+    ],
+    [
+     -0.0688,
+     1.6378,
+     0.0568
+    ],
+    [
+     -0.0728,
+     1.6362,
+     0.0158
+    ],
+    [
+     0.0779,
+     1.666,
+     0.0303
+    ],
+    [
+     0.0688,
+     1.6378,
+     0.0568
+    ],
+    [
+     0.0727,
+     1.6362,
+     0.0158
+    ],
+    [
+     0.0343,
+     1.4793,
+     -0.0427
+    ],
+    [
+     0.1609,
+     1.4394,
+     -0.0435
+    ],
+    [
+     0.3052,
+     1.2547,
+     -0.024
+    ],
+    [
+     0.4523,
+     1.0759,
+     0.0826
+    ],
+    [
+     0.4473,
+     1.0606,
+     0.1102
+    ],
+    [
+     0.4403,
+     1.0321,
+     0.1391
+    ],
+    [
+     0.4338,
+     1.0052,
+     0.1636
+    ],
+    [
+     0.4848,
+     1.0094,
+     0.1493
+    ],
+    [
+     0.4931,
+     0.976,
+     0.1637
+    ],
+    [
+     0.4951,
+     0.9558,
+     0.1701
+    ],
+    [
+     0.5002,
+     1.0083,
+     0.1361
+    ],
+    [
+     0.5103,
+     0.9729,
+     0.1469
+    ],
+    [
+     0.513,
+     0.9517,
+     0.1513
+    ],
+    [
+     0.5072,
+     1.0039,
+     0.115
+    ],
+    [
+     0.519,
+     0.9747,
+     0.1238
+    ],
+    [
+     0.5249,
+     0.95,
+     0.1293
+    ],
+    [
+     0.5094,
+     1.0022,
+     0.0969
+    ],
+    [
+     0.5202,
+     0.979,
+     0.0999
+    ],
+    [
+     0.5241,
+     0.9629,
+     0.1007
+    ],
+    [
+     0.4546,
+     1.0048,
+     0.0972
+    ],
+    [
+     0.4522,
+     1.076,
+     0.0825
+    ],
+    [
+     -0.0343,
+     1.4793,
+     -0.0427
+    ],
+    [
+     -0.1609,
+     1.4394,
+     -0.0435
+    ],
+    [
+     -0.3053,
+     1.2548,
+     -0.0241
+    ],
+    [
+     -0.4523,
+     1.076,
+     0.0827
+    ],
+    [
+     -0.4473,
+     1.0607,
+     0.1103
+    ],
+    [
+     -0.4403,
+     1.0323,
+     0.1392
+    ],
+    [
+     -0.4344,
+     1.0054,
+     0.1639
+    ],
+    [
+     -0.4848,
+     1.0095,
+     0.1494
+    ],
+    [
+     -0.4931,
+     0.9762,
+     0.1639
+    ],
+    [
+     -0.4951,
+     0.956,
+     0.1703
+    ],
+    [
+     -0.5002,
+     1.0085,
+     0.1363
+    ],
+    [
+     -0.5103,
+     0.9731,
+     0.1471
+    ],
+    [
+     -0.5129,
+     0.9519,
+     0.1515
+    ],
+    [
+     -0.5072,
+     1.0041,
+     0.1152
+    ],
+    [
+     -0.519,
+     0.9749,
+     0.124
+    ],
+    [
+     -0.5249,
+     0.9502,
+     0.1296
+    ],
+    [
+     -0.5094,
+     1.0023,
+     0.0971
+    ],
+    [
+     -0.5203,
+     0.9792,
+     0.1001
+    ],
+    [
+     -0.5241,
+     0.9631,
+     0.1009
+    ],
+    [
+     -0.4662,
+     1.0052,
+     0.1061
+    ],
+    [
+     -0.4522,
+     1.0761,
+     0.0826
+    ],
+    [
+     0.0851,
+     0.9495,
+     -0.0065
+    ],
+    [
+     0.1201,
+     0.4891,
+     -0.0212
+    ],
+    [
+     0.1522,
+     0.0648,
+     -0.0409
+    ],
+    [
+     0.1763,
+     0.0258,
+     0.0784
+    ],
+    [
+     -0.0851,
+     0.9495,
+     -0.0065
+    ],
+    [
+     -0.1201,
+     0.4891,
+     -0.0211
+    ],
+    [
+     -0.1522,
+     0.0648,
+     -0.041
+    ],
+    [
+     -0.1767,
+     0.0258,
+     0.0782
+    ],
+    [
+     0.0,
+     0.0001,
+     -0.0
+    ],
+    [
+     -0.4611,
+     1.0127,
+     0.1016
+    ],
+    [
+     -0.4523,
+     1.076,
+     0.0826
+    ],
+    [
+     0.4523,
+     1.0758,
+     0.0825
+    ]
+   ],
+   "sockets": [],
+   "slot_groups": [],
+   "meshes": 6,
+   "anims": 0,
+   "issues": []
+  }
+ },
+ "F_Hair_02_int_Skeleton": {
+  "cls": "Skeleton",
+  "size": 9320,
+  "views": {
+   "name": "F_Hair_02_int_Skeleton",
+   "cat": "Skeletons",
+   "complete": true,
+   "views": [
+    {
+     "id": "bones",
+     "label": "Bones + sockets",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "with_mesh",
+     "label": "On mesh",
+     "available": true,
+     "partial": false,
+     "needs": [
+      "SkeletalMesh using F_Hair_02_int_Skeleton"
+     ]
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "F_Hair_02_int_Skeleton",
+   "bones": [
+    [
+     "Root",
+     -1,
+     "Animation"
+    ],
+    [
+     "pelvis",
+     0,
+     "Animation"
+    ],
+    [
+     "spine_01",
+     1,
+     "Animation"
+    ],
+    [
+     "spine_02",
+     2,
+     "Animation"
+    ],
+    [
+     "spine_03",
+     3,
+     "Animation"
+    ],
+    [
+     "neck_01",
+     4,
+     "Animation"
+    ],
+    [
+     "head",
+     5,
+     "Animation"
+    ],
+    [
+     "hair_01",
+     6,
+     "Animation"
+    ],
+    [
+     "hair_02",
+     7,
+     "Animation"
+    ],
+    [
+     "hair_03",
+     8,
+     "Animation"
+    ],
+    [
+     "hair_04",
+     9,
+     "Animation"
+    ],
+    [
+     "L_eye",
+     6,
+     "Animation"
+    ],
+    [
+     "R_eye",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_b_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_b_02",
+     13,
+     "Animation"
+    ],
+    [
+     "Hair_bl_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_bl_02",
+     15,
+     "Animation"
+    ],
+    [
+     "Hair_l_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_l_02",
+     17,
+     "Animation"
+    ],
+    [
+     "Hair_fl_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_fl_02",
+     19,
+     "Animation"
+    ],
+    [
+     "Hair_br_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_br_02",
+     21,
+     "Animation"
+    ],
+    [
+     "Hair_r_01",
+     6,
+     "Animation"
+    ],
+    [
+     "clavicle_l",
+     4,
+     "Animation"
+    ],
+    [
+     "upperarm_l",
+     24,
+     "Animation"
+    ],
+    [
+     "lowerarm_l",
+     25,
+     "Animation"
+    ],
+    [
+     "hand_l",
+     26,
+     "Animation"
+    ],
+    [
+     "thumb_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "thumb_02_l",
+     28,
+     "Animation"
+    ],
+    [
+     "thumb_03_l",
+     29,
+     "Animation"
+    ],
+    [
+     "index_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "index_02_l",
+     31,
+     "Animation"
+    ],
+    [
+     "index_03_l",
+     32,
+     "Animation"
+    ],
+    [
+     "middle_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "middle_02_l",
+     34,
+     "Animation"
+    ],
+    [
+     "middle_03_l",
+     35,
+     "Animation"
+    ],
+    [
+     "ring_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "ring_02_l",
+     37,
+     "Animation"
+    ],
+    [
+     "ring_03_l",
+     38,
+     "Animation"
+    ],
+    [
+     "pinky_01_l",
+     27,
+     "Animation"
+    ],
+    [
+     "pinky_02_l",
+     40,
+     "Animation"
+    ],
+    [
+     "pinky_03_l",
+     41,
+     "Animation"
+    ],
+    [
+     "item_l",
+     27,
+     "Animation"
+    ],
+    [
+     "lowerarm_twist_01_l",
+     26,
+     "Animation"
+    ],
+    [
+     "clavicle_r",
+     4,
+     "Animation"
+    ],
+    [
+     "upperarm_r",
+     45,
+     "Animation"
+    ],
+    [
+     "lowerarm_r",
+     46,
+     "Animation"
+    ],
+    [
+     "hand_r",
+     47,
+     "Animation"
+    ],
+    [
+     "thumb_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "thumb_02_r",
+     49,
+     "Animation"
+    ],
+    [
+     "thumb_03_r",
+     50,
+     "Animation"
+    ],
+    [
+     "index_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "index_02_r",
+     52,
+     "Animation"
+    ],
+    [
+     "index_03_r",
+     53,
+     "Animation"
+    ],
+    [
+     "middle_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "middle_02_r",
+     55,
+     "Animation"
+    ],
+    [
+     "middle_03_r",
+     56,
+     "Animation"
+    ],
+    [
+     "ring_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "ring_02_r",
+     58,
+     "Animation"
+    ],
+    [
+     "ring_03_r",
+     59,
+     "Animation"
+    ],
+    [
+     "pinky_01_r",
+     48,
+     "Animation"
+    ],
+    [
+     "pinky_02_r",
+     61,
+     "Animation"
+    ],
+    [
+     "pinky_03_r",
+     62,
+     "Animation"
+    ],
+    [
+     "item_r",
+     48,
+     "Animation"
+    ],
+    [
+     "lowerarm_twist_01_r",
+     47,
+     "Animation"
+    ],
+    [
+     "thigh_l",
+     1,
+     "Animation"
+    ],
+    [
+     "calf_l",
+     66,
+     "Animation"
+    ],
+    [
+     "foot_l",
+     67,
+     "Animation"
+    ],
+    [
+     "ball_l",
+     68,
+     "Animation"
+    ],
+    [
+     "thigh_r",
+     1,
+     "Animation"
+    ],
+    [
+     "calf_r",
+     70,
+     "Animation"
+    ],
+    [
+     "foot_r",
+     71,
+     "Animation"
+    ],
+    [
+     "ball_r",
+     72,
+     "Animation"
+    ],
+    [
+     "ik_hand_root",
+     0,
+     "Animation"
+    ],
+    [
+     "ik_hand_gun",
+     74,
+     "Animation"
+    ],
+    [
+     "ik_hand_r",
+     75,
+     "Animation"
+    ],
+    [
+     "ik_hand_l",
+     75,
+     "Animation"
+    ],
+    [
+     "Hair_r_02",
+     23,
+     "Animation"
+    ],
+    [
+     "Hair_fr_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_fr_02",
+     79,
+     "Animation"
+    ]
+   ],
+   "points": [
+    [
+     0.0,
+     0.0001,
+     -0.0
+    ],
+    [
+     0.0,
+     0.9664,
+     0.0083
+    ],
+    [
+     0.0,
+     1.0613,
+     0.0082
+    ],
+    [
+     0.0,
+     1.1421,
+     0.0081
+    ],
+    [
+     0.0,
+     1.2991,
+     -0.0056
+    ],
+    [
+     0.0,
+     1.5254,
+     -0.0264
+    ],
+    [
+     0.0,
+     1.5959,
+     -0.0158
+    ],
+    [
+     -0.0,
+     1.7114,
+     -0.1099
+    ],
+    [
+     -0.0,
+     1.7053,
+     -0.1614
+    ],
+    [
+     -0.0,
+     1.6279,
+     -0.1899
+    ],
+    [
+     -0.0,
+     1.5474,
+     -0.1867
+    ],
+    [
+     0.034,
+     1.687,
+     0.075
+    ],
+    [
+     -0.034,
+     1.687,
+     0.075
+    ],
+    [
+     -0.0,
+     1.7171,
+     -0.1073
+    ],
+    [
+     -0.0,
+     1.6273,
+     -0.1073
+    ],
+    [
+     0.0651,
+     1.7171,
+     -0.0906
+    ],
+    [
+     0.0651,
+     1.6273,
+     -0.0906
+    ],
+    [
+     0.0937,
+     1.7171,
+     -0.0166
+    ],
+    [
+     0.0937,
+     1.6273,
+     -0.0166
+    ],
+    [
+     0.0788,
+     1.7171,
+     0.0621
+    ],
+    [
+     0.0788,
+     1.6273,
+     0.0621
+    ],
+    [
+     -0.0651,
+     1.7171,
+     -0.0906
+    ],
+    [
+     -0.0651,
+     1.6273,
+     -0.0906
+    ],
+    [
+     -0.0741,
+     1.6755,
+     0.0166
+    ],
+    [
+     0.0343,
+     1.4793,
+     -0.0427
+    ],
+    [
+     0.1609,
+     1.4394,
+     -0.0435
+    ],
+    [
+     0.3052,
+     1.2547,
+     -0.024
+    ],
+    [
+     0.4523,
+     1.0759,
+     0.0826
+    ],
+    [
+     0.4473,
+     1.0606,
+     0.1102
+    ],
+    [
+     0.4403,
+     1.0321,
+     0.1391
+    ],
+    [
+     0.4338,
+     1.0052,
+     0.1636
+    ],
+    [
+     0.4848,
+     1.0094,
+     0.1493
+    ],
+    [
+     0.4931,
+     0.976,
+     0.1637
+    ],
+    [
+     0.4951,
+     0.9558,
+     0.1701
+    ],
+    [
+     0.5002,
+     1.0083,
+     0.1361
+    ],
+    [
+     0.5103,
+     0.9729,
+     0.1469
+    ],
+    [
+     0.513,
+     0.9517,
+     0.1513
+    ],
+    [
+     0.5072,
+     1.0039,
+     0.115
+    ],
+    [
+     0.519,
+     0.9747,
+     0.1238
+    ],
+    [
+     0.5249,
+     0.95,
+     0.1293
+    ],
+    [
+     0.5094,
+     1.0022,
+     0.0969
+    ],
+    [
+     0.5202,
+     0.979,
+     0.0999
+    ],
+    [
+     0.5241,
+     0.9629,
+     0.1007
+    ],
+    [
+     0.4546,
+     1.0048,
+     0.0972
+    ],
+    [
+     0.4522,
+     1.076,
+     0.0825
+    ],
+    [
+     -0.0343,
+     1.4793,
+     -0.0427
+    ],
+    [
+     -0.1609,
+     1.4394,
+     -0.0435
+    ],
+    [
+     -0.3053,
+     1.2548,
+     -0.0241
+    ],
+    [
+     -0.4523,
+     1.076,
+     0.0827
+    ],
+    [
+     -0.4473,
+     1.0607,
+     0.1103
+    ],
+    [
+     -0.4403,
+     1.0323,
+     0.1392
+    ],
+    [
+     -0.4344,
+     1.0054,
+     0.1639
+    ],
+    [
+     -0.4848,
+     1.0095,
+     0.1494
+    ],
+    [
+     -0.4931,
+     0.9762,
+     0.1639
+    ],
+    [
+     -0.4951,
+     0.956,
+     0.1703
+    ],
+    [
+     -0.5002,
+     1.0085,
+     0.1363
+    ],
+    [
+     -0.5103,
+     0.9731,
+     0.1471
+    ],
+    [
+     -0.5129,
+     0.9519,
+     0.1515
+    ],
+    [
+     -0.5072,
+     1.0041,
+     0.1152
+    ],
+    [
+     -0.519,
+     0.9749,
+     0.124
+    ],
+    [
+     -0.5249,
+     0.9502,
+     0.1296
+    ],
+    [
+     -0.5094,
+     1.0023,
+     0.0971
+    ],
+    [
+     -0.5203,
+     0.9792,
+     0.1001
+    ],
+    [
+     -0.5241,
+     0.9631,
+     0.1009
+    ],
+    [
+     -0.4662,
+     1.0052,
+     0.1061
+    ],
+    [
+     -0.4522,
+     1.0761,
+     0.0826
+    ],
+    [
+     0.0851,
+     0.9495,
+     -0.0065
+    ],
+    [
+     0.1201,
+     0.4891,
+     -0.0212
+    ],
+    [
+     0.1522,
+     0.0648,
+     -0.0409
+    ],
+    [
+     0.1763,
+     0.0258,
+     0.0784
+    ],
+    [
+     -0.0851,
+     0.9495,
+     -0.0065
+    ],
+    [
+     -0.1201,
+     0.4891,
+     -0.0211
+    ],
+    [
+     -0.1522,
+     0.0648,
+     -0.041
+    ],
+    [
+     -0.1767,
+     0.0258,
+     0.0782
+    ],
+    [
+     0.0,
+     0.0001,
+     -0.0
+    ],
+    [
+     -0.4611,
+     1.0127,
+     0.1016
+    ],
+    [
+     -0.4523,
+     1.076,
+     0.0826
+    ],
+    [
+     0.4523,
+     1.0758,
+     0.0825
+    ],
+    [
+     -0.0741,
+     1.5736,
+     0.0166
+    ],
+    [
+     -0.0938,
+     1.6985,
+     0.0604
+    ],
+    [
+     -0.0938,
+     1.5967,
+     0.0604
+    ]
+   ],
+   "sockets": [],
+   "slot_groups": [],
+   "meshes": 6,
+   "anims": 0,
+   "issues": []
+  }
+ },
+ "F_Hair_04_Skeleton": {
+  "cls": "Skeleton",
+  "size": 9320,
+  "views": {
+   "name": "F_Hair_04_Skeleton",
+   "cat": "Skeletons",
+   "complete": true,
+   "views": [
+    {
+     "id": "bones",
+     "label": "Bones + sockets",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "with_mesh",
+     "label": "On mesh",
+     "available": true,
+     "partial": false,
+     "needs": [
+      "SkeletalMesh using F_Hair_04_Skeleton"
+     ]
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "F_Hair_04_Skeleton",
+   "bones": [
+    [
+     "Root",
+     -1,
+     "Animation"
+    ],
+    [
+     "pelvis",
+     0,
+     "Animation"
+    ],
+    [
+     "spine_01",
+     1,
+     "Animation"
+    ],
+    [
+     "spine_02",
+     2,
+     "Animation"
+    ],
+    [
+     "spine_03",
+     3,
+     "Animation"
+    ],
+    [
+     "neck_01",
+     4,
+     "Animation"
+    ],
+    [
+     "head",
+     5,
+     "Animation"
+    ],
+    [
+     "hair_01",
+     6,
+     "Animation"
+    ],
+    [
+     "hair_02",
+     7,
+     "Animation"
+    ],
+    [
+     "hair_03",
+     8,
+     "Animation"
+    ],
+    [
+     "hair_04",
+     9,
+     "Animation"
+    ],
+    [
+     "L_eye",
+     6,
+     "Animation"
+    ],
+    [
+     "R_eye",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_r_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_r_02",
+     13,
+     "Animation"
+    ],
+    [
+     "Hair_br_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_br_02",
+     15,
+     "Animation"
+    ],
+    [
+     "Hair_b_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_b_02",
+     17,
+     "Animation"
+    ],
+    [
+     "Hair_fr_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_fr_02",
+     19,
+     "Animation"
+    ],
+    [
+     "Hair_l_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_l_02",
+     21,
+     "Animation"
+    ],
+    [
+     "Hair_bl_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_bl_02",
+     23,
+     "Animation"
+    ],
+    [
+     "Hair_fl_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_fl_02",
+     25,
+     "Animation"
+    ],
+    [
+     "clavicle_l",
+     4,
+     "Animation"
+    ],
+    [
+     "upperarm_l",
+     27,
+     "Animation"
+    ],
+    [
+     "lowerarm_l",
+     28,
+     "Animation"
+    ],
+    [
+     "hand_l",
+     29,
+     "Animation"
+    ],
+    [
+     "thumb_01_l",
+     30,
+     "Animation"
+    ],
+    [
+     "thumb_02_l",
+     31,
+     "Animation"
+    ],
+    [
+     "thumb_03_l",
+     32,
+     "Animation"
+    ],
+    [
+     "index_01_l",
+     30,
+     "Animation"
+    ],
+    [
+     "index_02_l",
+     34,
+     "Animation"
+    ],
+    [
+     "index_03_l",
+     35,
+     "Animation"
+    ],
+    [
+     "middle_01_l",
+     30,
+     "Animation"
+    ],
+    [
+     "middle_02_l",
+     37,
+     "Animation"
+    ],
+    [
+     "middle_03_l",
+     38,
+     "Animation"
+    ],
+    [
+     "ring_01_l",
+     30,
+     "Animation"
+    ],
+    [
+     "ring_02_l",
+     40,
+     "Animation"
+    ],
+    [
+     "ring_03_l",
+     41,
+     "Animation"
+    ],
+    [
+     "pinky_01_l",
+     30,
+     "Animation"
+    ],
+    [
+     "pinky_02_l",
+     43,
+     "Animation"
+    ],
+    [
+     "pinky_03_l",
+     44,
+     "Animation"
+    ],
+    [
+     "item_l",
+     30,
+     "Animation"
+    ],
+    [
+     "lowerarm_twist_01_l",
+     29,
+     "Animation"
+    ],
+    [
+     "clavicle_r",
+     4,
+     "Animation"
+    ],
+    [
+     "upperarm_r",
+     48,
+     "Animation"
+    ],
+    [
+     "lowerarm_r",
+     49,
+     "Animation"
+    ],
+    [
+     "hand_r",
+     50,
+     "Animation"
+    ],
+    [
+     "thumb_01_r",
+     51,
+     "Animation"
+    ],
+    [
+     "thumb_02_r",
+     52,
+     "Animation"
+    ],
+    [
+     "thumb_03_r",
+     53,
+     "Animation"
+    ],
+    [
+     "index_01_r",
+     51,
+     "Animation"
+    ],
+    [
+     "index_02_r",
+     55,
+     "Animation"
+    ],
+    [
+     "index_03_r",
+     56,
+     "Animation"
+    ],
+    [
+     "middle_01_r",
+     51,
+     "Animation"
+    ],
+    [
+     "middle_02_r",
+     58,
+     "Animation"
+    ],
+    [
+     "middle_03_r",
+     59,
+     "Animation"
+    ],
+    [
+     "ring_01_r",
+     51,
+     "Animation"
+    ],
+    [
+     "ring_02_r",
+     61,
+     "Animation"
+    ],
+    [
+     "ring_03_r",
+     62,
+     "Animation"
+    ],
+    [
+     "pinky_01_r",
+     51,
+     "Animation"
+    ],
+    [
+     "pinky_02_r",
+     64,
+     "Animation"
+    ],
+    [
+     "pinky_03_r",
+     65,
+     "Animation"
+    ],
+    [
+     "item_r",
+     51,
+     "Animation"
+    ],
+    [
+     "lowerarm_twist_01_r",
+     50,
+     "Animation"
+    ],
+    [
+     "thigh_l",
+     1,
+     "Animation"
+    ],
+    [
+     "calf_l",
+     69,
+     "Animation"
+    ],
+    [
+     "foot_l",
+     70,
+     "Animation"
+    ],
+    [
+     "ball_l",
+     71,
+     "Animation"
+    ],
+    [
+     "thigh_r",
+     1,
+     "Animation"
+    ],
+    [
+     "calf_r",
+     73,
+     "Animation"
+    ],
+    [
+     "foot_r",
+     74,
+     "Animation"
+    ],
+    [
+     "ball_r",
+     75,
+     "Animation"
+    ],
+    [
+     "ik_hand_root",
+     0,
+     "Animation"
+    ],
+    [
+     "ik_hand_gun",
+     77,
+     "Animation"
+    ],
+    [
+     "ik_hand_r",
+     78,
+     "Animation"
+    ],
+    [
+     "ik_hand_l",
+     78,
+     "Animation"
+    ]
+   ],
+   "points": [
+    [
+     0.0,
+     0.0001,
+     -0.0
+    ],
+    [
+     0.0,
+     0.9664,
+     0.0083
+    ],
+    [
+     0.0,
+     1.0613,
+     0.0082
+    ],
+    [
+     0.0,
+     1.1421,
+     0.0081
+    ],
+    [
+     0.0,
+     1.2991,
+     -0.0056
+    ],
+    [
+     0.0,
+     1.5254,
+     -0.0264
+    ],
+    [
+     0.0,
+     1.5959,
+     -0.0158
+    ],
+    [
+     -0.0,
+     1.7114,
+     -0.1099
+    ],
+    [
+     -0.0,
+     1.7053,
+     -0.1614
+    ],
+    [
+     -0.0,
+     1.6279,
+     -0.1899
+    ],
+    [
+     -0.0,
+     1.5474,
+     -0.1867
+    ],
+    [
+     0.034,
+     1.687,
+     0.075
+    ],
+    [
+     -0.034,
+     1.687,
+     0.075
+    ],
+    [
+     -0.1243,
+     1.6985,
+     -0.0322
+    ],
+    [
+     -0.1243,
+     1.5967,
+     -0.0322
+    ],
+    [
+     -0.0793,
+     1.6984,
+     -0.1135
+    ],
+    [
+     -0.0793,
+     1.5965,
+     -0.1135
+    ],
+    [
+     -0.0,
+     1.6985,
+     -0.1395
+    ],
+    [
+     -0.0,
+     1.5967,
+     -0.1395
+    ],
+    [
+     -0.0938,
+     1.6985,
+     0.0604
+    ],
+    [
+     -0.0938,
+     1.5967,
+     0.0604
+    ],
+    [
+     0.1243,
+     1.6985,
+     -0.0322
+    ],
+    [
+     0.1243,
+     1.5967,
+     -0.0322
+    ],
+    [
+     0.0793,
+     1.6984,
+     -0.1135
+    ],
+    [
+     0.0793,
+     1.5965,
+     -0.1135
+    ],
+    [
+     0.0938,
+     1.6985,
+     0.0604
+    ],
+    [
+     0.0938,
+     1.5967,
+     0.0604
+    ],
+    [
+     0.0343,
+     1.4793,
+     -0.0427
+    ],
+    [
+     0.1609,
+     1.4394,
+     -0.0435
+    ],
+    [
+     0.3052,
+     1.2547,
+     -0.024
+    ],
+    [
+     0.4523,
+     1.0759,
+     0.0826
+    ],
+    [
+     0.4473,
+     1.0606,
+     0.1102
+    ],
+    [
+     0.4403,
+     1.0321,
+     0.1391
+    ],
+    [
+     0.4338,
+     1.0052,
+     0.1636
+    ],
+    [
+     0.4848,
+     1.0094,
+     0.1493
+    ],
+    [
+     0.4931,
+     0.976,
+     0.1637
+    ],
+    [
+     0.4951,
+     0.9558,
+     0.1701
+    ],
+    [
+     0.5002,
+     1.0083,
+     0.1361
+    ],
+    [
+     0.5103,
+     0.9729,
+     0.1469
+    ],
+    [
+     0.513,
+     0.9517,
+     0.1513
+    ],
+    [
+     0.5072,
+     1.0039,
+     0.115
+    ],
+    [
+     0.519,
+     0.9747,
+     0.1238
+    ],
+    [
+     0.5249,
+     0.95,
+     0.1293
+    ],
+    [
+     0.5094,
+     1.0022,
+     0.0969
+    ],
+    [
+     0.5202,
+     0.979,
+     0.0999
+    ],
+    [
+     0.5241,
+     0.9629,
+     0.1007
+    ],
+    [
+     0.4546,
+     1.0048,
+     0.0972
+    ],
+    [
+     0.4522,
+     1.076,
+     0.0825
+    ],
+    [
+     -0.0343,
+     1.4793,
+     -0.0427
+    ],
+    [
+     -0.1609,
+     1.4394,
+     -0.0435
+    ],
+    [
+     -0.3053,
+     1.2548,
+     -0.0241
+    ],
+    [
+     -0.4523,
+     1.076,
+     0.0827
+    ],
+    [
+     -0.4473,
+     1.0607,
+     0.1103
+    ],
+    [
+     -0.4403,
+     1.0323,
+     0.1392
+    ],
+    [
+     -0.4344,
+     1.0054,
+     0.1639
+    ],
+    [
+     -0.4848,
+     1.0095,
+     0.1494
+    ],
+    [
+     -0.4931,
+     0.9762,
+     0.1639
+    ],
+    [
+     -0.4951,
+     0.956,
+     0.1703
+    ],
+    [
+     -0.5002,
+     1.0085,
+     0.1363
+    ],
+    [
+     -0.5103,
+     0.9731,
+     0.1471
+    ],
+    [
+     -0.5129,
+     0.9519,
+     0.1515
+    ],
+    [
+     -0.5072,
+     1.0041,
+     0.1152
+    ],
+    [
+     -0.519,
+     0.9749,
+     0.124
+    ],
+    [
+     -0.5249,
+     0.9502,
+     0.1296
+    ],
+    [
+     -0.5094,
+     1.0023,
+     0.0971
+    ],
+    [
+     -0.5203,
+     0.9792,
+     0.1001
+    ],
+    [
+     -0.5241,
+     0.9631,
+     0.1009
+    ],
+    [
+     -0.4662,
+     1.0052,
+     0.1061
+    ],
+    [
+     -0.4522,
+     1.0761,
+     0.0826
+    ],
+    [
+     0.0851,
+     0.9495,
+     -0.0065
+    ],
+    [
+     0.1201,
+     0.4891,
+     -0.0212
+    ],
+    [
+     0.1522,
+     0.0648,
+     -0.0409
+    ],
+    [
+     0.1763,
+     0.0258,
+     0.0784
+    ],
+    [
+     -0.0851,
+     0.9495,
+     -0.0065
+    ],
+    [
+     -0.1201,
+     0.4891,
+     -0.0211
+    ],
+    [
+     -0.1522,
+     0.0648,
+     -0.041
+    ],
+    [
+     -0.1767,
+     0.0258,
+     0.0782
+    ],
+    [
+     0.0,
+     0.0001,
+     -0.0
+    ],
+    [
+     -0.4611,
+     1.0127,
+     0.1016
+    ],
+    [
+     -0.4523,
+     1.076,
+     0.0826
+    ],
+    [
+     0.4523,
+     1.0758,
+     0.0825
+    ]
+   ],
+   "sockets": [],
+   "slot_groups": [],
+   "meshes": 5,
+   "anims": 0,
+   "issues": []
+  }
+ },
+ "F_Hair_05_Skeleton": {
+  "cls": "Skeleton",
+  "size": 8642,
+  "views": {
+   "name": "F_Hair_05_Skeleton",
+   "cat": "Skeletons",
+   "complete": true,
+   "views": [
+    {
+     "id": "bones",
+     "label": "Bones + sockets",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "with_mesh",
+     "label": "On mesh",
+     "available": true,
+     "partial": false,
+     "needs": [
+      "SkeletalMesh using F_Hair_05_Skeleton"
+     ]
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "F_Hair_05_Skeleton",
+   "bones": [
+    [
+     "Root",
+     -1,
+     "Animation"
+    ],
+    [
+     "pelvis",
+     0,
+     "Animation"
+    ],
+    [
+     "spine_01",
+     1,
+     "Animation"
+    ],
+    [
+     "spine_02",
+     2,
+     "Animation"
+    ],
+    [
+     "spine_03",
+     3,
+     "Animation"
+    ],
+    [
+     "neck_01",
+     4,
+     "Animation"
+    ],
+    [
+     "head",
+     5,
+     "Animation"
+    ],
+    [
+     "hair_01",
+     6,
+     "Animation"
+    ],
+    [
+     "hair_02",
+     7,
+     "Animation"
+    ],
+    [
+     "hair_03",
+     8,
+     "Animation"
+    ],
+    [
+     "hair_04",
+     9,
+     "Animation"
+    ],
+    [
+     "L_eye",
+     6,
+     "Animation"
+    ],
+    [
+     "R_eye",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_r_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_r_02",
+     13,
+     "Animation"
+    ],
+    [
+     "Hair_fr_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_fr_02",
+     15,
+     "Animation"
+    ],
+    [
+     "Hair_bl_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_bl_02",
+     17,
+     "Animation"
+    ],
+    [
+     "Hair_br_01",
+     6,
+     "Animation"
+    ],
+    [
+     "Hair_br_02",
+     19,
+     "Animation"
+    ],
+    [
+     "clavicle_l",
+     4,
+     "Animation"
+    ],
+    [
+     "upperarm_l",
+     21,
+     "Animation"
+    ],
+    [
+     "lowerarm_l",
+     22,
+     "Animation"
+    ],
+    [
+     "hand_l",
+     23,
+     "Animation"
+    ],
+    [
+     "thumb_01_l",
+     24,
+     "Animation"
+    ],
+    [
+     "thumb_02_l",
+     25,
+     "Animation"
+    ],
+    [
+     "thumb_03_l",
+     26,
+     "Animation"
+    ],
+    [
+     "index_01_l",
+     24,
+     "Animation"
+    ],
+    [
+     "index_02_l",
+     28,
+     "Animation"
+    ],
+    [
+     "index_03_l",
+     29,
+     "Animation"
+    ],
+    [
+     "middle_01_l",
+     24,
+     "Animation"
+    ],
+    [
+     "middle_02_l",
+     31,
+     "Animation"
+    ],
+    [
+     "middle_03_l",
+     32,
+     "Animation"
+    ],
+    [
+     "ring_01_l",
+     24,
+     "Animation"
+    ],
+    [
+     "ring_02_l",
+     34,
+     "Animation"
+    ],
+    [
+     "ring_03_l",
+     35,
+     "Animation"
+    ],
+    [
+     "pinky_01_l",
+     24,
+     "Animation"
+    ],
+    [
+     "pinky_02_l",
+     37,
+     "Animation"
+    ],
+    [
+     "pinky_03_l",
+     38,
+     "Animation"
+    ],
+    [
+     "item_l",
+     24,
+     "Animation"
+    ],
+    [
+     "lowerarm_twist_01_l",
+     23,
+     "Animation"
+    ],
+    [
+     "clavicle_r",
+     4,
+     "Animation"
+    ],
+    [
+     "upperarm_r",
+     42,
+     "Animation"
+    ],
+    [
+     "lowerarm_r",
+     43,
+     "Animation"
+    ],
+    [
+     "hand_r",
+     44,
+     "Animation"
+    ],
+    [
+     "thumb_01_r",
+     45,
+     "Animation"
+    ],
+    [
+     "thumb_02_r",
+     46,
+     "Animation"
+    ],
+    [
+     "thumb_03_r",
+     47,
+     "Animation"
+    ],
+    [
+     "index_01_r",
+     45,
+     "Animation"
+    ],
+    [
+     "index_02_r",
+     49,
+     "Animation"
+    ],
+    [
+     "index_03_r",
+     50,
+     "Animation"
+    ],
+    [
+     "middle_01_r",
+     45,
+     "Animation"
+    ],
+    [
+     "middle_02_r",
+     52,
+     "Animation"
+    ],
+    [
+     "middle_03_r",
+     53,
+     "Animation"
+    ],
+    [
+     "ring_01_r",
+     45,
+     "Animation"
+    ],
+    [
+     "ring_02_r",
+     55,
+     "Animation"
+    ],
+    [
+     "ring_03_r",
+     56,
+     "Animation"
+    ],
+    [
+     "pinky_01_r",
+     45,
+     "Animation"
+    ],
+    [
+     "pinky_02_r",
+     58,
+     "Animation"
+    ],
+    [
+     "pinky_03_r",
+     59,
+     "Animation"
+    ],
+    [
+     "item_r",
+     45,
+     "Animation"
+    ],
+    [
+     "lowerarm_twist_01_r",
+     44,
+     "Animation"
+    ],
+    [
+     "thigh_l",
+     1,
+     "Animation"
+    ],
+    [
+     "calf_l",
+     63,
+     "Animation"
+    ],
+    [
+     "foot_l",
+     64,
+     "Animation"
+    ],
+    [
+     "ball_l",
+     65,
+     "Animation"
+    ],
+    [
+     "thigh_r",
+     1,
+     "Animation"
+    ],
+    [
+     "calf_r",
+     67,
+     "Animation"
+    ],
+    [
+     "foot_r",
+     68,
+     "Animation"
+    ],
+    [
+     "ball_r",
+     69,
+     "Animation"
+    ],
+    [
+     "ik_hand_root",
+     0,
+     "Animation"
+    ],
+    [
+     "ik_hand_gun",
+     71,
+     "Animation"
+    ],
+    [
+     "ik_hand_r",
+     72,
+     "Animation"
+    ],
+    [
+     "ik_hand_l",
+     72,
+     "Animation"
+    ]
+   ],
+   "points": [
+    [
+     0.0,
+     0.0001,
+     -0.0
+    ],
+    [
+     0.0,
+     0.9664,
+     0.0083
+    ],
+    [
+     0.0,
+     1.0613,
+     0.0082
+    ],
+    [
+     0.0,
+     1.1421,
+     0.0081
+    ],
+    [
+     0.0,
+     1.2991,
+     -0.0056
+    ],
+    [
+     0.0,
+     1.5254,
+     -0.0264
+    ],
+    [
+     0.0,
+     1.5959,
+     -0.0158
+    ],
+    [
+     -0.0,
+     1.7114,
+     -0.1099
+    ],
+    [
+     -0.0,
+     1.7053,
+     -0.1614
+    ],
+    [
+     -0.0,
+     1.6279,
+     -0.1899
+    ],
+    [
+     -0.0,
+     1.5474,
+     -0.1867
+    ],
+    [
+     0.034,
+     1.687,
+     0.075
+    ],
+    [
+     -0.034,
+     1.687,
+     0.075
+    ],
+    [
+     -0.0878,
+     1.7263,
+     -0.018
+    ],
+    [
+     -0.0878,
+     1.6609,
+     -0.018
+    ],
+    [
+     -0.0752,
+     1.7109,
+     0.0504
+    ],
+    [
+     -0.0752,
+     1.6456,
+     0.0504
+    ],
+    [
+     0.0254,
+     1.7084,
+     -0.1006
+    ],
+    [
+     0.0254,
+     1.643,
+     -0.1006
+    ],
+    [
+     -0.048,
+     1.7181,
+     -0.0887
+    ],
+    [
+     -0.048,
+     1.6527,
+     -0.0887
+    ],
+    [
+     0.0343,
+     1.4793,
+     -0.0427
+    ],
+    [
+     0.1609,
+     1.4394,
+     -0.0435
+    ],
+    [
+     0.3052,
+     1.2547,
+     -0.024
+    ],
+    [
+     0.4523,
+     1.0759,
+     0.0826
+    ],
+    [
+     0.4473,
+     1.0606,
+     0.1102
+    ],
+    [
+     0.4403,
+     1.0321,
+     0.1391
+    ],
+    [
+     0.4338,
+     1.0052,
+     0.1636
+    ],
+    [
+     0.4848,
+     1.0094,
+     0.1493
+    ],
+    [
+     0.4931,
+     0.976,
+     0.1637
+    ],
+    [
+     0.4951,
+     0.9558,
+     0.1701
+    ],
+    [
+     0.5002,
+     1.0083,
+     0.1361
+    ],
+    [
+     0.5103,
+     0.9729,
+     0.1469
+    ],
+    [
+     0.513,
+     0.9517,
+     0.1513
+    ],
+    [
+     0.5072,
+     1.0039,
+     0.115
+    ],
+    [
+     0.519,
+     0.9747,
+     0.1238
+    ],
+    [
+     0.5249,
+     0.95,
+     0.1293
+    ],
+    [
+     0.5094,
+     1.0022,
+     0.0969
+    ],
+    [
+     0.5202,
+     0.979,
+     0.0999
+    ],
+    [
+     0.5241,
+     0.9629,
+     0.1007
+    ],
+    [
+     0.4546,
+     1.0048,
+     0.0972
+    ],
+    [
+     0.4522,
+     1.076,
+     0.0825
+    ],
+    [
+     -0.0343,
+     1.4793,
+     -0.0427
+    ],
+    [
+     -0.1609,
+     1.4394,
+     -0.0435
+    ],
+    [
+     -0.3053,
+     1.2548,
+     -0.0241
+    ],
+    [
+     -0.4523,
+     1.076,
+     0.0827
+    ],
+    [
+     -0.4473,
+     1.0607,
+     0.1103
+    ],
+    [
+     -0.4403,
+     1.0323,
+     0.1392
+    ],
+    [
+     -0.4344,
+     1.0054,
+     0.1639
+    ],
+    [
+     -0.4848,
+     1.0095,
+     0.1494
+    ],
+    [
+     -0.4931,
+     0.9762,
+     0.1639
+    ],
+    [
+     -0.4951,
+     0.956,
+     0.1703
+    ],
+    [
+     -0.5002,
+     1.0085,
+     0.1363
+    ],
+    [
+     -0.5103,
+     0.9731,
+     0.1471
+    ],
+    [
+     -0.5129,
+     0.9519,
+     0.1515
+    ],
+    [
+     -0.5072,
+     1.0041,
+     0.1152
+    ],
+    [
+     -0.519,
+     0.9749,
+     0.124
+    ],
+    [
+     -0.5249,
+     0.9502,
+     0.1296
+    ],
+    [
+     -0.5094,
+     1.0023,
+     0.0971
+    ],
+    [
+     -0.5203,
+     0.9792,
+     0.1001
+    ],
+    [
+     -0.5241,
+     0.9631,
+     0.1009
+    ],
+    [
+     -0.4662,
+     1.0052,
+     0.1061
+    ],
+    [
+     -0.4522,
+     1.0761,
+     0.0826
+    ],
+    [
+     0.0851,
+     0.9495,
+     -0.0065
+    ],
+    [
+     0.1201,
+     0.4891,
+     -0.0212
+    ],
+    [
+     0.1522,
+     0.0648,
+     -0.0409
+    ],
+    [
+     0.1763,
+     0.0258,
+     0.0784
+    ],
+    [
+     -0.0851,
+     0.9495,
+     -0.0065
+    ],
+    [
+     -0.1201,
+     0.4891,
+     -0.0211
+    ],
+    [
+     -0.1522,
+     0.0648,
+     -0.041
+    ],
+    [
+     -0.1767,
+     0.0258,
+     0.0782
+    ],
+    [
+     0.0,
+     0.0001,
+     -0.0
+    ],
+    [
+     -0.4611,
+     1.0127,
+     0.1016
+    ],
+    [
+     -0.4523,
+     1.076,
+     0.0826
+    ],
+    [
+     0.4523,
+     1.0758,
+     0.0825
+    ]
+   ],
+   "sockets": [],
+   "slot_groups": [],
+   "meshes": 3,
+   "anims": 0,
+   "issues": []
+  }
+ },
+ "F_Hair_01_FX": {
+  "cls": "StaticMesh",
+  "size": 231647,
+  "views": {
+   "name": "F_Hair_01_FX",
+   "cat": "Models",
+   "complete": false,
+   "views": [
+    {
+     "id": "mesh",
+     "label": "Mesh",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "wireframe",
+     "label": "Wireframe",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "textured",
+     "label": "Textured",
+     "available": true,
+     "partial": true,
+     "needs": [
+      "texture M_Hair_26_int_D",
+      "texture M_Hair_26_int_N",
+      "texture M_Hair_26_int_RMA1"
+     ]
+    }
+   ],
+   "missing": [
+    "texture M_Hair_26_int_D",
+    "texture M_Hair_26_int_N",
+    "texture M_Hair_26_int_RMA1"
+   ]
+  },
+  "info": {
+   "name": "F_Hair_01_FX",
+   "kind": "StaticMesh",
+   "skeleton": null,
+   "bones": [],
+   "anims": [],
+   "materials": [
+    {
+     "slot": "M_M_Hair_01_FX_A",
+     "material": "M_M_Hair_01_FX_A",
+     "textures": [
+      {
+       "param": "Diffuse",
+       "name": "M_Hair_26_int_D",
+       "id": null
+      },
+      {
+       "param": "Base_Normal",
+       "name": "M_Hair_26_int_N",
+       "id": null
+      },
+      {
+       "param": "Ramp(R) & Roughness(G) & AO(B) & ColorMask(Alpha)",
+       "name": "M_Hair_26_int_RMA1",
+       "id": null
+      }
+     ],
+     "scalars": {
+      "Diffuse Intensity": 0.1,
+      "Offset X": 0.066667,
+      "Offset Y": 0.085714,
+      "Roughness Offset": 0.002857,
+      "Specular Intensity": 0.490476,
+      "Alpha": 0.75,
+      "Alpha Clip": 0.6,
+      "DirLight Specular Intensity": 0.0,
+      "Hair Metallic": 0.07619,
+      "Normal Intensity": 2.0,
+      "Normal Tiling": 1.0,
+      "Roughness": 0.447619,
+      "Tangent Rotate": 1.4,
+      "RefractionDepthBias": 0.0
+     },
+     "vectors": {
+      "Camera Light Color": [
+       0.95833,
+       0.92154,
+       0.83813,
+       0.03
+      ],
+      "Camera Light Diffuse Color": [
+       0.34375,
+       0.13388,
+       0.04705,
+       0.03
+      ],
+      "Color Far": [
+       0.09375,
+       0.0549,
+       0.04335,
+       1.0
+      ],
+      "Color Root": [
+       0.06771,
+       0.05258,
+       0.04136,
+       1.0
+      ]
+     }
+    }
+   ],
+   "missing": [
+    "texture M_Hair_26_int_D",
+    "texture M_Hair_26_int_N",
+    "texture M_Hair_26_int_RMA1"
+   ],
+   "lods": [
+    {
+     "verts": 6887,
+     "tris": 6296
+    }
+   ]
+  },
+  "glb": {
+   "bytes": 297364,
+   "meshes": 1,
+   "nodes": 1,
+   "skins": 0,
+   "animations": 0,
+   "materials": 1,
+   "images": 0,
+   "prims": [
+    {
+     "attr": [
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0"
+     ],
+     "count": 6887
+    }
+   ]
+  }
+ },
+ "F_Hair_01_FX_cut": {
+  "cls": "StaticMesh",
+  "size": 94787,
+  "views": {
+   "name": "F_Hair_01_FX_cut",
+   "cat": "Models",
+   "complete": false,
+   "views": [
+    {
+     "id": "mesh",
+     "label": "Mesh",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "wireframe",
+     "label": "Wireframe",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "textured",
+     "label": "Textured",
+     "available": true,
+     "partial": true,
+     "needs": [
+      "texture M_Hair_26_int_D",
+      "texture M_Hair_26_int_N",
+      "texture M_Hair_26_int_RMA1"
+     ]
+    }
+   ],
+   "missing": [
+    "texture M_Hair_26_int_D",
+    "texture M_Hair_26_int_N",
+    "texture M_Hair_26_int_RMA1"
+   ]
+  },
+  "info": {
+   "name": "F_Hair_01_FX_cut",
+   "kind": "StaticMesh",
+   "skeleton": null,
+   "bones": [],
+   "anims": [],
+   "materials": [
+    {
+     "slot": "M_M_Hair_01_FX_A",
+     "material": "M_M_Hair_01_FX_A",
+     "textures": [
+      {
+       "param": "Diffuse",
+       "name": "M_Hair_26_int_D",
+       "id": null
+      },
+      {
+       "param": "Base_Normal",
+       "name": "M_Hair_26_int_N",
+       "id": null
+      },
+      {
+       "param": "Ramp(R) & Roughness(G) & AO(B) & ColorMask(Alpha)",
+       "name": "M_Hair_26_int_RMA1",
+       "id": null
+      }
+     ],
+     "scalars": {
+      "Diffuse Intensity": 0.1,
+      "Offset X": 0.066667,
+      "Offset Y": 0.085714,
+      "Roughness Offset": 0.002857,
+      "Specular Intensity": 0.490476,
+      "Alpha": 0.75,
+      "Alpha Clip": 0.6,
+      "DirLight Specular Intensity": 0.0,
+      "Hair Metallic": 0.07619,
+      "Normal Intensity": 2.0,
+      "Normal Tiling": 1.0,
+      "Roughness": 0.447619,
+      "Tangent Rotate": 1.4,
+      "RefractionDepthBias": 0.0
+     },
+     "vectors": {
+      "Camera Light Color": [
+       0.95833,
+       0.92154,
+       0.83813,
+       0.03
+      ],
+      "Camera Light Diffuse Color": [
+       0.34375,
+       0.13388,
+       0.04705,
+       0.03
+      ],
+      "Color Far": [
+       0.09375,
+       0.0549,
+       0.04335,
+       1.0
+      ],
+      "Color Root": [
+       0.06771,
+       0.05258,
+       0.04136,
+       1.0
+      ]
+     }
+    }
+   ],
+   "missing": [
+    "texture M_Hair_26_int_D",
+    "texture M_Hair_26_int_N",
+    "texture M_Hair_26_int_RMA1"
+   ],
+   "lods": [
+    {
+     "verts": 2831,
+     "tris": 2414
+    }
+   ]
+  },
+  "glb": {
+   "bytes": 120992,
+   "meshes": 1,
+   "nodes": 1,
+   "skins": 0,
+   "animations": 0,
+   "materials": 1,
+   "images": 0,
+   "prims": [
+    {
+     "attr": [
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0"
+     ],
+     "count": 2831
+    }
+   ]
+  }
+ },
+ "F_Hair_03_FX": {
+  "cls": "StaticMesh",
+  "size": 196071,
+  "views": {
+   "name": "F_Hair_03_FX",
+   "cat": "Models",
+   "complete": true,
+   "views": [
+    {
+     "id": "mesh",
+     "label": "Mesh",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "wireframe",
+     "label": "Wireframe",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "textured",
+     "label": "Textured",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "F_Hair_03_FX",
+   "kind": "StaticMesh",
+   "skeleton": null,
+   "bones": [],
+   "anims": [],
+   "materials": [
+    {
+     "slot": "M_F_Hair_04_FX_A",
+     "material": "M_F_Hair_04_FX_A",
+     "textures": [
+      {
+       "param": "Diffuse",
+       "name": "T_Hair_03_FX_D",
+       "id": "151eddf9e0"
+      },
+      {
+       "param": "Base_Normal",
+       "name": "T_Hair_03_FX_N",
+       "id": "30268890e2"
+      },
+      {
+       "param": "Ramp(R) & Roughness(G) & AO(B) & ColorMask(Alpha)",
+       "name": "T_Hair_03_FX_RMA",
+       "id": "db96942d41"
+      }
+     ],
+     "scalars": {
+      "Diffuse Intensity": 0.1,
+      "Offset X": 0.066667,
+      "Offset Y": 0.085714,
+      "Roughness Offset": 0.002857,
+      "Specular Intensity": 0.5,
+      "Alpha": 0.25,
+      "Alpha Clip": 0.4,
+      "AO": 1.582795,
+      "ColorDark": 0.533333,
+      "DirLight Specular Intensity": 0.52381,
+      "Hair Metallic": 0.0,
+      "Normal Intensity": 0.6,
+      "Normal Tiling": 1.0,
+      "Roughness": 1.0,
+      "Tangent Rotate": 0.0,
+      "RefractionDepthBias": 0.0
+     },
+     "vectors": {
+      "Camera Light Color": [
+       0.95833,
+       0.92154,
+       0.83813,
+       0.03
+      ],
+      "Camera Light Diffuse Color": [
+       0.34375,
+       0.13388,
+       0.04705,
+       0.03
+      ],
+      "Color Far": [
+       0.03125,
+       0.01318,
+       0.00781,
+       1.0
+      ],
+      "Color Root": [
+       0.04167,
+       0.03581,
+       0.03147,
+       1.0
+      ]
+     }
+    }
+   ],
+   "missing": [],
+   "lods": [
+    {
+     "verts": 4062,
+     "tris": 5426
+    }
+   ]
+  },
+  "glb": {
+   "bytes": 2905832,
+   "meshes": 1,
+   "nodes": 1,
+   "skins": 0,
+   "animations": 0,
+   "materials": 1,
+   "images": 2,
+   "prims": [
+    {
+     "attr": [
+      "NORMAL",
+      "POSITION",
+      "TEXCOORD_0"
+     ],
+     "count": 4062
+    }
+   ]
+  }
+ },
+ "CardCollection_Image_BG_06": {
+  "cls": "Texture2D",
+  "size": 1048848,
+  "views": {
+   "name": "CardCollection_Image_BG_06",
+   "cat": "Textures",
+   "complete": true,
+   "views": [
+    {
+     "id": "image",
+     "label": "Image",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "channels",
+     "label": "Channels R/G/B/A",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "mips",
+     "label": "Mip chain (1)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "CardCollection_Image_BG_06",
+   "format": "PF_ETC2_RGBA",
+   "w": 1024,
+   "h": 1024,
+   "auto_nz": false,
+   "mips": [
+    [
+     1024,
+     1024,
+     true
+    ]
+   ],
+   "props": {
+    "LightingGuid": "b9a312bbf626724b9979a65c21849335",
+    "LODGroup": "TEXTUREGROUP_UI"
+   }
+  },
+  "rgba_sha256": "e029077913052c21110776b4c97f7f7fe2b11aeef4d3733433b65e574e897f86",
+  "decoded_size": [
+   1024,
+   1024
+  ]
+ },
+ "CardCollection_Image_BG_06_L": {
+  "cls": "Texture2D",
+  "size": 1048848,
+  "views": {
+   "name": "CardCollection_Image_BG_06_L",
+   "cat": "Textures",
+   "complete": true,
+   "views": [
+    {
+     "id": "image",
+     "label": "Image",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "channels",
+     "label": "Channels R/G/B/A",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "mips",
+     "label": "Mip chain (1)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "CardCollection_Image_BG_06_L",
+   "format": "PF_ETC2_RGBA",
+   "w": 1024,
+   "h": 1024,
+   "auto_nz": false,
+   "mips": [
+    [
+     1024,
+     1024,
+     true
+    ]
+   ],
+   "props": {
+    "LightingGuid": "a0534256b70406409c66fa60c62d8b9f",
+    "LODGroup": "TEXTUREGROUP_UI"
+   }
+  },
+  "rgba_sha256": "e029077913052c21110776b4c97f7f7fe2b11aeef4d3733433b65e574e897f86",
+  "decoded_size": [
+   1024,
+   1024
+  ]
+ },
+ "CardCollection_Image_BG_06_R": {
+  "cls": "Texture2D",
+  "size": 1048848,
+  "views": {
+   "name": "CardCollection_Image_BG_06_R",
+   "cat": "Textures",
+   "complete": true,
+   "views": [
+    {
+     "id": "image",
+     "label": "Image",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "channels",
+     "label": "Channels R/G/B/A",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "mips",
+     "label": "Mip chain (1)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "CardCollection_Image_BG_06_R",
+   "format": "PF_ETC2_RGBA",
+   "w": 1024,
+   "h": 1024,
+   "auto_nz": false,
+   "mips": [
+    [
+     1024,
+     1024,
+     true
+    ]
+   ],
+   "props": {
+    "LightingGuid": "8eacf6d10bda3048a97caea798c88b3e",
+    "LODGroup": "TEXTUREGROUP_UI"
+   }
+  },
+  "rgba_sha256": "e24870426be1024839054651475e435310683280821ede3cb7d56907e69254f8",
+  "decoded_size": [
+   1024,
+   1024
+  ]
+ },
+ "F_body_sss": {
+  "cls": "Texture2D",
+  "size": 553,
+  "views": {
+   "name": "F_body_sss",
+   "cat": "Textures",
+   "complete": true,
+   "views": [
+    {
+     "id": "image",
+     "label": "Image",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "channels",
+     "label": "Channels R/G/B/A",
+     "available": true,
+     "partial": false,
+     "needs": []
+    },
+    {
+     "id": "mips",
+     "label": "Mip chain (9)",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "name": "F_body_sss",
+   "format": "PF_ETC2_RGB",
+   "w": 256,
+   "h": 256,
+   "auto_nz": false,
+   "mips": [
+    [
+     256,
+     256,
+     true
+    ],
+    [
+     128,
+     128,
+     true
+    ],
+    [
+     64,
+     64,
+     true
+    ],
+    [
+     32,
+     32,
+     true
+    ],
+    [
+     16,
+     16,
+     true
+    ],
+    [
+     8,
+     8,
+     true
+    ],
+    [
+     4,
+     4,
+     true
+    ],
+    [
+     4,
+     4,
+     true
+    ],
+    [
+     4,
+     4,
+     true
+    ]
+   ],
+   "props": {
+    "LightingGuid": "c40e49e9f0439547a2ab7942ffa3b511",
+    "SRGB": false,
+    "LODGroup": "TEXTUREGROUP_CharacterSpecular"
+   }
+  },
+  "rgba_sha256": "1f7c004834072971f84c639e9a680abe516057dc1dc1ed672f94191add9b1e6f",
+  "decoded_size": [
+   256,
+   256
+  ]
+ },
+ "Tesla_Drift.bnk": {
+  "cls": "bnk",
+  "size": 189720,
+  "views": {
+   "name": "Tesla_Drift.bnk",
+   "cat": "Audio",
+   "complete": true,
+   "views": [
+    {
+     "id": "play",
+     "label": "Play",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "bnk",
+   "items": [
+    {
+     "n": 5128416,
+     "size": 34803,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 4.07,
+     "pcm": false
+    },
+    {
+     "n": 47287741,
+     "size": 9412,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 1.0,
+     "pcm": false
+    },
+    {
+     "n": 158922399,
+     "size": 19755,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 2.01,
+     "pcm": false
+    },
+    {
+     "n": 236751211,
+     "size": 34254,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 2.56,
+     "pcm": false
+    },
+    {
+     "n": 260388052,
+     "size": 6508,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 0.67,
+     "pcm": false
+    }
+   ],
+   "decoder": true
+  }
+ },
+ "Vehicle_ATGMotorCycle_014.bnk": {
+  "cls": "bnk",
+  "size": 313937,
+  "views": {
+   "name": "Vehicle_ATGMotorCycle_014.bnk",
+   "cat": "Audio",
+   "complete": true,
+   "views": [
+    {
+     "id": "play",
+     "label": "Play",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "bnk",
+   "items": [
+    {
+     "n": 76760368,
+     "size": 41261,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 4.92,
+     "pcm": false
+    },
+    {
+     "n": 149921847,
+     "size": 52893,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 3.9,
+     "pcm": false
+    },
+    {
+     "n": 216608426,
+     "size": 12487,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 1.54,
+     "pcm": false
+    },
+    {
+     "n": 363775763,
+     "size": 96462,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 10.34,
+     "pcm": false
+    },
+    {
+     "n": 427233209,
+     "size": 69331,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 6.6,
+     "pcm": false
+    }
+   ],
+   "decoder": true
+  }
+ },
+ "Vehicle_Gemera.bnk": {
+  "cls": "bnk",
+  "size": 868315,
+  "views": {
+   "name": "Vehicle_Gemera.bnk",
+   "cat": "Audio",
+   "complete": true,
+   "views": [
+    {
+     "id": "play",
+     "label": "Play",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "bnk",
+   "items": [
+    {
+     "n": 27267725,
+     "size": 802832,
+     "codec": "ADM2"
+    },
+    {
+     "n": 162567370,
+     "size": 8829,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 1.16,
+     "pcm": false
+    },
+    {
+     "n": 430285138,
+     "size": 23488,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 3.28,
+     "pcm": false
+    },
+    {
+     "n": 927415437,
+     "size": 8111,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 1.21,
+     "pcm": false
+    },
+    {
+     "n": 1016740185,
+     "size": 9016,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 1.16,
+     "pcm": false
+    }
+   ],
+   "decoder": true
+  }
+ },
+ "Vehicle_Gemera_1.bnk": {
+  "cls": "bnk",
+  "size": 169002,
+  "views": {
+   "name": "Vehicle_Gemera_1.bnk",
+   "cat": "Audio",
+   "complete": true,
+   "views": [
+    {
+     "id": "play",
+     "label": "Play",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "bnk",
+   "items": [
+    {
+     "n": 20963651,
+     "size": 15981,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 1.96,
+     "pcm": false
+    },
+    {
+     "n": 162567370,
+     "size": 8829,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 1.16,
+     "pcm": false
+    },
+    {
+     "n": 427583305,
+     "size": 17305,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 2.2,
+     "pcm": false
+    },
+    {
+     "n": 430285138,
+     "size": 23488,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 3.28,
+     "pcm": false
+    },
+    {
+     "n": 543227617,
+     "size": 17165,
+     "codec": "0xffff",
+     "ch": 2,
+     "rate": 48000,
+     "dur": 2.17,
+     "pcm": false
+    }
+   ],
+   "decoder": true
+  }
+ },
+ "DefaultDeviceProfiles.ini": {
+  "cls": "ini",
+  "size": 12128,
+  "views": {
+   "name": "DefaultDeviceProfiles.ini",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "binary/encrypted - hex",
+   "text": "3f 8b ac 50 cf 49 31 ba d9 af e9 2c b7 45 f3 95\n3f 83 1b 1c 91 79 7a c6 c5 68 ab ab aa a8 74 76\nfa 17 16 45 be 4c b0 fb 87 c0 fc aa a5 62 84 71\n17 76 bd db 8c 10 10 08 4d a9 44 1f d9 a9 56 c4\n1d ca 82"
+  }
+ },
+ "DefaultEngineRedirects_BLUEHOLE.ini": {
+  "cls": "ini",
+  "size": 192,
+  "views": {
+   "name": "DefaultEngineRedirects_BLUEHOLE.ini",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "binary/encrypted - hex",
+   "text": "9d 1f d7 1d 25 e8 d1 f7 db ab 32 6f 70 d7 ac 8b\n12 10 fd 49 35 b0 2f b8 2b f2 33 ad 5c 70 0e 62\nd5 34 36 a0 c1 b4 e8 61 16 d3 33 1a be 8f bb c3\n46 c6 46 07 6b 50 e9 fe 83 8d a3 a0 d5 d2 e8 38\nd3 08 f0"
+  }
+ },
+ "DefaultEngineRedirects_BLUEHOLECompressed.ini": {
+  "cls": "ini",
+  "size": 123008,
+  "views": {
+   "name": "DefaultEngineRedirects_BLUEHOLECompressed.ini",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "binary/encrypted - hex",
+   "text": "8e 78 64 c7 00 94 68 89 50 a5 81 3a d1 45 82 0f\n8e 64 9a 75 81 b7 2e 2f 5e be e9 b8 0c 2e 3a bc\nc7 35 94 27 6d a2 a6 34 95 d8 94 b0 b9 bf df 24\n2c 1b 32 3e 07 6f e7 b3 78 64 c0 54 10 44 a9 37\n6b 47 8b"
+  }
+ },
+ "DefaultEngineRedirects_JAPANKOREA.ini": {
+  "cls": "ini",
+  "size": 32,
+  "views": {
+   "name": "DefaultEngineRedirects_JAPANKOREA.ini",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "binary/encrypted - hex",
+   "text": "ad c3 79 f9 60 c0 68 c9 ab d8 11 fb 23 36 97 67\n42 82 0e de 0b 8c 61 f2 0e bf 31 42 aa cf 00 05"
+  }
+ },
+ "AllTypes.json": {
+  "cls": "json",
+  "size": 4735,
+  "views": {
+   "name": "AllTypes.json",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "text",
+   "text": "{\r\n\t\"AllTypes\": [\r\n\t\t\"Bool\",\r\n\t\t\"Int\",\r\n\t\t\"Float\",\r\n\t\t\"String\",\r\n\t\t\"Character\",\r\n\t\t\"Player\",\r\n\t\t\"Vector\",\r\n\t\t\"CreativeAsset\",\r\n\t\t\"CreativeInstance\",\r\n\t\t\"ItemPreset\",\r\n\t\t\"PropPreset\",\r\n\t\t\"PropShopPrese"
+  }
+ },
+ "Presets.json": {
+  "cls": "json",
+  "size": 90946,
+  "views": {
+   "name": "Presets.json",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "text",
+   "text": "{\r\n  \"Presets\": [\r\n    {\r\n      \"KeyName\": \"GameProcess1\",\r\n      \"Name\": \"\u5339\u914d\u9636\u6bb5\",\r\n      \"CodeName\": \"UGCLuaGlobalDefine.Enum_GameProcessType.GameMatchPrepare\",\r\n      \"Menu\": \"Preset\",\r\n      \"Catego"
+  }
+ },
+ "Variable.json": {
+  "cls": "json",
+  "size": 65344,
+  "views": {
+   "name": "Variable.json",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "text",
+   "text": "{\r\n  \"Blackboard\": [\r\n    {\r\n      \"GlobalType\": {\r\n        \"TypeString\": \"BLIT_CodeType\",\r\n        \"TypeName\": \"GlobalCustomVar_Number\"\r\n      },\r\n      \"PlayerType\": {\r\n        \"TypeString\": \"BLIT_C"
+  }
+ },
+ "Game.locres": {
+  "cls": "locres",
+  "size": 7891,
+  "views": {
+   "name": "Game.locres",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "locres",
+   "text": "[]  \u7ec4\u961f\u4eba\u6570 = \u062d\u062c\u0645 \u0627\u0644\u0641\u0631\u064a\u0642\n[] 6\u90091 = \u0627\u062e\u062a\u0631 1 \u0645\u0646 6\n[] {0}% = %{0}\n[] \u4e0a\u4f20\u4e2d = \u062c\u0627\u0631\u064d \u0627\u0644\u062a\u062d\u0645\u064a\u0644...\n[] \u4e0a\u4f20\u4e2d... = \u062c\u0627\u0631\u064d \u0627\u0644\u062a\u062d\u0645\u064a\u0644...\n[] \u4eca\u65e5\u4e0d\u518d\u63d0\u793a = \u0644\u0627 \u062a\u0630\u0643\u0631\u0646\u064a \u0645\u0631\u0629 \u0623\u062e\u0631\u0649 \u0627\u0644\u064a\u0648\u0645.\n[] \u4f20\u9001 = \u0646\u0642\u0644 \u0641\u0648\u0631\u064a\n[] \u4fdd\u5b58\u81f3\u624b\u673a = \u062d\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u062c\u0647\u0627\u0632\n[] \u516c\u5f00 = "
+  }
+ },
+ "Game_1.locres": {
+  "cls": "locres",
+  "size": 8899,
+  "views": {
+   "name": "Game_1.locres",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "locres",
+   "text": "[]  \u7ec4\u961f\u4eba\u6570 = Teamgr\u00f6\u00dfe\n[] 6\u90091 = W\u00e4hle 1 von 6\n[] {0}% = {0}%\n[] \u4e0a\u4f20\u4e2d = Hochladen \u2026\n[] \u4e0a\u4f20\u4e2d... = Hochladen \u2026\n[] \u4eca\u65e5\u4e0d\u518d\u63d0\u793a = Heute nicht mehr erinnern.\n[] \u4f20\u9001 = Transporter\n[] \u4fdd\u5b58\u81f3\u624b\u673a = Auf Ger\u00e4t speichern\n[] \u516c\u5f00 "
+  }
+ },
+ "Game_10.locres": {
+  "cls": "locres",
+  "size": 9255,
+  "views": {
+   "name": "Game_10.locres",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "locres",
+   "text": "[]  \u7ec4\u961f\u4eba\u6570 =  \u1021\u101e\u1004\u103a\u1038\u1021\u101b\u103d\u101a\u103a\u1021\u1005\u102c\u1038\n[] 6\u90091 = 6 \u1001\u102f\u1011\u1032\u1019\u103e 1 \u1001\u102f\u1000\u102d\u102f \u101b\u103d\u1031\u1038\u1001\u103b\u101a\u103a\u1015\u102b\n[] {0}% = {0}%\n[] \u4e0a\u4f20\u4e2d = \u1021\u1015\u103a\u101c\u102f\u1012\u103a\u1010\u1004\u103a\u1014\u1031\u101e\u100a\u103a\u2026\n[] \u4e0a\u4f20\u4e2d... = \u1021\u1015\u103a\u101c\u102f\u1012\u103a\u1010\u1004\u103a\u1014\u1031\u101e\u100a\u103a...\n[] \u4eca\u65e5\u4e0d\u518d\u63d0\u793a = \u101a\u1014\u1031\u1037 \u1011\u1015\u103a\u101e\u1010\u102d\u1019\u1015\u1031\u1038\u1015\u102b\u1014\u103e\u1004\u1037\u103a\u104b\n[] \u4f20\u9001 = Teleport \u101c\u102f\u1015\u103a\u1019\u100a\u103a\n[] "
+  }
+ },
+ "Game_11.locres": {
+  "cls": "locres",
+  "size": 8783,
+  "views": {
+   "name": "Game_11.locres",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "locres",
+   "text": "[]  \u7ec4\u961f\u4eba\u6570 = Tamanho da Equipe\n[] 6\u90091 = Escolha 1 de 6\n[] {0}% = {0}%\n[] \u4e0a\u4f20\u4e2d = Salvando...\n[] \u4e0a\u4f20\u4e2d... = Salvando...\n[] \u4eca\u65e5\u4e0d\u518d\u63d0\u793a = N\u00e3o lembrar-me novamente hoje.\n[] \u4f20\u9001 = Teletransportar\n[] \u4fdd\u5b58\u81f3\u624b\u673a = Salvar no"
+  }
+ },
+ "ActorStrongestSquadFeature.lua": {
+  "cls": "lua",
+  "size": 43898,
+  "views": {
+   "name": "ActorStrongestSquadFeature.lua",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "lua bytecode - sirf strings",
+   "text": "WDW33%\nPBB.02\nUDE348\ncDG2/%\n333333\ncDG2/%\nsvD.22\nRNX42%\nsvD.22\n9GY5f0\n9GY5f4\n9GY5f0\n9GY5f4\ncDG2/%\nsvD.22\ncDG2/%\n9GY5f0\n9GY5f4\nRNX42%\n9GY5f0\n9GY5f4\nsvD.22\ncDG2/%\nsvD.22\n9GY5f0\n9GY5f4\ncDG2/%\nsvD.22\nRNX4"
+  }
+ },
+ "AsyncBackgroundBase.lua": {
+  "cls": "lua",
+  "size": 10286,
+  "views": {
+   "name": "AsyncBackgroundBase.lua",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "lua bytecode - sirf strings",
+   "text": "cDG2/%\ncDG2/%\ncDG2/%\nbNC5%2 \nsvD.22\nxLW3/8\ncDG2/%\nxLW3/8\nsvD.22\nsvD.22\nsvD.22\nsvD.22\nsvD.22\nsvD.22\ncDG2/%\nsvD.22\ncDG2/%\ncDG2/%"
+  }
+ },
+ "AsyncSpinMainBase.lua": {
+  "cls": "lua",
+  "size": 20667,
+  "views": {
+   "name": "AsyncSpinMainBase.lua",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "lua bytecode - sirf strings",
+   "text": "cDG2/%\nunF3/:\nXO_3/6\nXO_3/6\nXO_3/6\ncDG2/%\nXO_3/6\ncDG2/%\nsvD.22\ncDG2/%\nsvD.22\nSFw326\nsvD.22\ncDG2/%\nsvD.22\ncDG2/%\ncDG2/%\nsvD.22\nsvD.22\ncDG2/%\nBJWi-7\nRNX42%\ncDG2/%\nRNX42%\nRNX42%\ncDG2/%\nRNX42%\nRNX42%\ncDG2"
+  }
+ },
+ "ChatHandler.lua": {
+  "cls": "lua",
+  "size": 28584,
+  "views": {
+   "name": "ChatHandler.lua",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "lua bytecode - sirf strings",
+   "text": "cDG2/%\nsvD.22\ncDG2/%\ncDG2/%\nsvD.22\nbNC5%2\nbNC5%2\nsvD.22\ncDG2/%\nbNC5%2\nsvD.22\ncDG2/%\nsvD.22\ncDG2/%\ncDG2/%\nsvD.22\ncDG2/%\nsvD.22\nsCOg{w\ncDG2/%\nsvD.22\nsvD.22\ncDG2/%\ncDG2/%\nsvD.22\nsvD.22\ncDG2/%\ncDG2/%\nsvD."
+  }
+ },
+ "1.txt": {
+  "cls": "txt",
+  "size": 0,
+  "views": {
+   "name": "1.txt",
+   "cat": "Files",
+   "complete": true,
+   "views": [
+    {
+     "id": "text",
+     "label": "Text",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "text",
+   "text": ""
+  }
+ },
+ "11047550.wem": {
+  "cls": "wem",
+  "size": 63641,
+  "views": {
+   "name": "11047550.wem",
+   "cat": "Audio",
+   "complete": true,
+   "views": [
+    {
+     "id": "play",
+     "label": "Play",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "wem",
+   "items": [
+    {
+     "n": "",
+     "size": 63641,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 8.8,
+     "pcm": false
+    }
+   ],
+   "decoder": true
+  }
+ },
+ "530414633.wem": {
+  "cls": "wem",
+  "size": 33912,
+  "views": {
+   "name": "530414633.wem",
+   "cat": "Audio",
+   "complete": true,
+   "views": [
+    {
+     "id": "play",
+     "label": "Play",
+     "available": true,
+     "partial": false,
+     "needs": []
+    }
+   ],
+   "missing": []
+  },
+  "info": {
+   "kind": "wem",
+   "items": [
+    {
+     "n": "",
+     "size": 33912,
+     "codec": "0xffff",
+     "ch": 1,
+     "rate": 48000,
+     "dur": 4.9,
+     "pcm": false
+    }
+   ],
+   "decoder": true
+  }
+ }
+}

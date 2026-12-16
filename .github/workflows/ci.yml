@@ -1,0 +1,71 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  core:
+    name: C++ core (build, smoke tests, sanitizers, JNI bridge)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install build tools
+        run: sudo apt-get update && sudo apt-get install -y ninja-build cmake g++ python3
+
+      - name: Build core
+        run: |
+          cmake -S core -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+          cmake --build build
+
+      - name: Smoke tests (data free)
+        run: python3 core/tests/ci_smoke.py build/uecore_cli golden
+
+      - name: Sanitizer build (ASan + UBSan) and smoke tests
+        run: |
+          CXXFLAGS="-fsanitize=address,undefined -fno-omit-frame-pointer -g -O1" cmake -S core -B build_asan -G Ninja -DCMAKE_BUILD_TYPE=Debug
+          cmake --build build_asan
+          ASAN_OPTIONS=detect_leaks=0 python3 core/tests/ci_smoke.py build_asan/uecore_cli golden
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: JNI bridge test (real JNI calls inside an embedded JVM, -Xcheck:jni)
+        run: |
+          g++ -std=c++17 -O1 -Icore/include -Icore/third_party -I"$JAVA_HOME/include" -I"$JAVA_HOME/include/linux" \
+              core/jni/uebridge.cpp core/jni/jni_test.cpp build/libuecore.a build/libt2d.a \
+              -L"$JAVA_HOME/lib/server" -ljvm -Wl,-rpath,"$JAVA_HOME/lib/server" -o jni_test
+          ./jni_test golden/testdata
+
+  android:
+    name: Android APK (debug)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Install SDK / NDK / CMake
+        run: sdkmanager "platforms;android-34" "build-tools;34.0.0" "ndk;26.1.10909125" "cmake;3.22.1"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build debug APK
+        working-directory: android
+        run: gradle --no-daemon assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ue-viewer-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
